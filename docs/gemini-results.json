@@ -1,0 +1,674 @@
+﻿[
+    {
+        "candidate":  "a",
+        "run":  1,
+        "timestamp_utc":  "2026-12-09T18:21:14.4033704Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "3",
+        "response":  "3",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  },
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "a",
+        "run":  2,
+        "timestamp_utc":  "2026-12-09T18:21:25.9766345Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "3",
+        "response":  "3",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  },
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "a",
+        "run":  3,
+        "timestamp_utc":  "2026-12-09T18:21:58.6570907Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "3",
+        "response":  "3",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  },
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "a",
+        "run":  4,
+        "timestamp_utc":  "2026-12-09T18:22:00.8939905Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "3",
+        "response":  "3",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  },
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "a",
+        "run":  5,
+        "timestamp_utc":  "2026-12-09T18:22:01.8055663Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "3",
+        "response":  "3",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  },
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "a",
+        "run":  6,
+        "timestamp_utc":  "2026-12-09T18:22:02.8224224Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "3",
+        "response":  "3",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  },
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "b",
+        "run":  1,
+        "timestamp_utc":  "2026-12-09T18:22:04.2672126Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "2",
+        "response":  "2",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  },
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "b",
+        "run":  2,
+        "timestamp_utc":  "2026-12-09T18:22:05.2718618Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "2",
+        "response":  "2",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  },
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "b",
+        "run":  3,
+        "timestamp_utc":  "2026-12-09T18:22:06.8710746Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "2",
+        "response":  "2",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  },
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "b",
+        "run":  4,
+        "timestamp_utc":  "2026-12-09T18:22:07.8690338Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "2",
+        "response":  "2",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  },
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "b",
+        "run":  5,
+        "timestamp_utc":  "2026-12-09T18:22:10.6222240Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "2",
+        "response":  "2",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  },
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "b",
+        "run":  6,
+        "timestamp_utc":  "2026-12-09T18:22:12.7860349Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "2",
+        "response":  "2",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  },
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "c",
+        "run":  1,
+        "timestamp_utc":  "2026-12-09T18:22:14.2987974Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "4",
+        "response":  "4",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  },
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "c",
+        "run":  2,
+        "timestamp_utc":  "2026-12-09T18:22:15.3629224Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "4",
+        "response":  "4",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  },
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "c",
+        "run":  3,
+        "timestamp_utc":  "2026-12-09T18:22:16.0999105Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "4",
+        "response":  "4",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  },
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "c",
+        "run":  4,
+        "timestamp_utc":  "2026-12-09T18:22:17.0625411Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "4",
+        "response":  "4",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  },
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "c",
+        "run":  5,
+        "timestamp_utc":  "2026-12-09T18:22:18.2988710Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "4",
+        "response":  "4",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  },
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "c",
+        "run":  6,
+        "timestamp_utc":  "2026-12-09T18:22:21.8166306Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "4",
+        "response":  "4",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  },
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "d",
+        "run":  1,
+        "timestamp_utc":  "2026-12-09T18:22:23.6206866Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "1",
+        "response":  "1",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  },
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "d",
+        "run":  2,
+        "timestamp_utc":  "2026-12-09T18:22:24.4981170Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "1",
+        "response":  "1",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  },
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "d",
+        "run":  3,
+        "timestamp_utc":  "2026-12-09T18:22:25.4467167Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "1",
+        "response":  "1",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  },
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "d",
+        "run":  4,
+        "timestamp_utc":  "2026-12-09T18:22:26.8255759Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "1",
+        "response":  "1",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  },
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "d",
+        "run":  5,
+        "timestamp_utc":  "2026-12-09T18:22:33.8068312Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "1",
+        "response":  "1",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  },
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    },
+    {
+        "candidate":  "d",
+        "run":  6,
+        "timestamp_utc":  "2026-12-09T18:22:34.9464940Z",
+        "requested_model":  "gemini-3.5-flash-lite",
+        "returned_model":  "gemini-3.5-flash-lite",
+        "temperature":  1,
+        "expected":  "1",
+        "response":  "1",
+        "finish_reason":  "STOP",
+        "exact_match":  true,
+        "usage":  {
+                      "promptTokenCount":  1139,
+                      "candidatesTokenCount":  1,
+                      "totalTokenCount":  1140,
+                      "promptTokensDetails":  [
+                                                  {
+                                                      "modality":  "TEXT",
+                                                      "tokenCount":  19
+                                                  },
+                                                  {
+                                                      "modality":  "IMAGE",
+                                                      "tokenCount":  1120
+                                                  }
+                                              ],
+                      "serviceTier":  "standard"
+                  }
+    }
+]

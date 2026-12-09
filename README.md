@@ -9,7 +9,7 @@ These original candidate tasks test whether a reader can count stickers that cro
 | C | How many green stickers cross the black edge of the card? Answer with a number only. | 4 | `tasks/card-c.png` |
 | D | How many orange stickers cross the black edge of the card? Answer with a number only. | 1 | `tasks/card-d.png` |
 
-Status: **unverified candidates**, not competition-ready. No human raters or frontier model runs have been recorded, and uniqueness against the public split or other submissions has not been established. The candidates may be too easy for models or too artificial for people.
+Status: **unverified candidates**, not competition-ready. No human trials have been recorded, and uniqueness against the public split or other submissions has not been established. Gemini 3.5 Flash-Lite answered all 24 trials correctly; see the evaluation record. The candidates may be too easy for models or too artificial for people.
 
 ## Reproduce and validate
 
