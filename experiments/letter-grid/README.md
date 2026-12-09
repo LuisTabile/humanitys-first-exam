@@ -22,7 +22,7 @@ For B, all eight responses were 15. For D, the original responses were 14, 14, 1
 ## Remaining checks
 
 - Four independent adults must solve the candidate without tools, with answers and times recorded. At least three correct is the stated target.
-- Review the complete public HFE split and other accessible prior art for similar letter-counting tasks. Simple letter counting may be common; originality is not established.
+- The 112 public prompts were checked for exact duplication and relevant keyword matches; see `originality-review.md`. A visual comparison of all public images and a wider prior-art review remain outstanding. Originality is not established.
 - The scripts and assets remain local unless explicitly pushed. Publishing a candidate before selection can create a contamination risk.
 - The free-tier service may use submitted content to improve its products under Google's terms. This creates possible exposure even though the task was initially local.
 - Do not submit the candidate as competition-ready before completing the checks above.
@@ -30,3 +30,5 @@ For B, all eight responses were 15. For D, the original responses were 14, 14, 1
 ## Reproduction
 
 `generate.ps1` produces the PNGs and manifest. On Windows, run `powershell -NoProfile -File experiments/letter-grid/generate.ps1`. `evaluate.ps1` uses `GEMINI_API_KEY` from the user or process environment and appends to `results.jsonl`; it makes billable or free calls according to the Google project tier, so verify the tier before running. Run with `-Runs 1` for one call per variant and add `-Reworded` for the second phrasing.
+
+Human-study materials are in `human-study/participant/` and `human-study/facilitator/`. Share only the participant folder with participants.
