@@ -1,0 +1,3 @@
+# Pilot plan
+
+Generate four independent 6-by-6 grids containing only E and F. Ask how many F symbols appear. Each grid has a different correct count and uses a deterministic random seed. The target is visual symbol counting, not domain knowledge; the large clear grid can be checked with pen and paper. Screen one candidate on a free-tier multimodal model; if it fails, rerun six independent trials and then test surface variants. Record all trials, including correct answers and API errors. Human trials and a separate uniqueness review remain necessary. These locally generated assets have not been published as of creation.
