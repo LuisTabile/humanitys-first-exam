@@ -1,0 +1,458 @@
+﻿[
+    {
+        "id":  "h",
+        "reworded":  "Count the envelopes whose two stamps are not the same color. Give only the number.",
+        "prompt":  "How many envelopes have two stamps of different colors? Answer with a number only.",
+        "image":  "envelopes-h.png",
+        "expected":  8,
+        "pairs":  [
+                      {
+                          "y":  25,
+                          "different":  true,
+                          "first":  "#158248",
+                          "second":  "#D52D36",
+                          "x":  25
+                      },
+                      {
+                          "y":  25,
+                          "different":  false,
+                          "first":  "#158248",
+                          "second":  "#158248",
+                          "x":  320
+                      },
+                      {
+                          "y":  25,
+                          "different":  false,
+                          "first":  "#158248",
+                          "second":  "#158248",
+                          "x":  615
+                      },
+                      {
+                          "y":  25,
+                          "different":  false,
+                          "first":  "#158248",
+                          "second":  "#158248",
+                          "x":  910
+                      },
+                      {
+                          "y":  25,
+                          "different":  true,
+                          "first":  "#158248",
+                          "second":  "#D52D36",
+                          "x":  1205
+                      },
+                      {
+                          "y":  365,
+                          "different":  true,
+                          "first":  "#E07212",
+                          "second":  "#D52D36",
+                          "x":  25
+                      },
+                      {
+                          "y":  365,
+                          "different":  true,
+                          "first":  "#E07212",
+                          "second":  "#D52D36",
+                          "x":  320
+                      },
+                      {
+                          "y":  365,
+                          "different":  true,
+                          "first":  "#D52D36",
+                          "second":  "#E07212",
+                          "x":  615
+                      },
+                      {
+                          "y":  365,
+                          "different":  false,
+                          "first":  "#1671C5",
+                          "second":  "#1671C5",
+                          "x":  910
+                      },
+                      {
+                          "y":  365,
+                          "different":  true,
+                          "first":  "#1671C5",
+                          "second":  "#158248",
+                          "x":  1205
+                      },
+                      {
+                          "y":  705,
+                          "different":  false,
+                          "first":  "#E07212",
+                          "second":  "#E07212",
+                          "x":  25
+                      },
+                      {
+                          "y":  705,
+                          "different":  true,
+                          "first":  "#1671C5",
+                          "second":  "#D52D36",
+                          "x":  320
+                      },
+                      {
+                          "y":  705,
+                          "different":  false,
+                          "first":  "#158248",
+                          "second":  "#158248",
+                          "x":  615
+                      },
+                      {
+                          "y":  705,
+                          "different":  true,
+                          "first":  "#D52D36",
+                          "second":  "#158248",
+                          "x":  910
+                      },
+                      {
+                          "y":  705,
+                          "different":  false,
+                          "first":  "#158248",
+                          "second":  "#158248",
+                          "x":  1205
+                      }
+                  ]
+    },
+    {
+        "id":  "i",
+        "reworded":  "Count the envelopes whose two stamps are not the same color. Give only the number.",
+        "prompt":  "How many envelopes have two stamps of different colors? Answer with a number only.",
+        "image":  "envelopes-i.png",
+        "expected":  7,
+        "pairs":  [
+                      {
+                          "y":  25,
+                          "different":  true,
+                          "first":  "#158248",
+                          "second":  "#E07212",
+                          "x":  25
+                      },
+                      {
+                          "y":  25,
+                          "different":  true,
+                          "first":  "#E07212",
+                          "second":  "#1671C5",
+                          "x":  320
+                      },
+                      {
+                          "y":  25,
+                          "different":  false,
+                          "first":  "#1671C5",
+                          "second":  "#1671C5",
+                          "x":  615
+                      },
+                      {
+                          "y":  25,
+                          "different":  false,
+                          "first":  "#D52D36",
+                          "second":  "#D52D36",
+                          "x":  910
+                      },
+                      {
+                          "y":  25,
+                          "different":  true,
+                          "first":  "#158248",
+                          "second":  "#D52D36",
+                          "x":  1205
+                      },
+                      {
+                          "y":  365,
+                          "different":  true,
+                          "first":  "#E07212",
+                          "second":  "#158248",
+                          "x":  25
+                      },
+                      {
+                          "y":  365,
+                          "different":  false,
+                          "first":  "#D52D36",
+                          "second":  "#D52D36",
+                          "x":  320
+                      },
+                      {
+                          "y":  365,
+                          "different":  true,
+                          "first":  "#D52D36",
+                          "second":  "#1671C5",
+                          "x":  615
+                      },
+                      {
+                          "y":  365,
+                          "different":  false,
+                          "first":  "#D52D36",
+                          "second":  "#D52D36",
+                          "x":  910
+                      },
+                      {
+                          "y":  365,
+                          "different":  true,
+                          "first":  "#158248",
+                          "second":  "#D52D36",
+                          "x":  1205
+                      },
+                      {
+                          "y":  705,
+                          "different":  false,
+                          "first":  "#D52D36",
+                          "second":  "#D52D36",
+                          "x":  25
+                      },
+                      {
+                          "y":  705,
+                          "different":  false,
+                          "first":  "#D52D36",
+                          "second":  "#D52D36",
+                          "x":  320
+                      },
+                      {
+                          "y":  705,
+                          "different":  false,
+                          "first":  "#1671C5",
+                          "second":  "#1671C5",
+                          "x":  615
+                      },
+                      {
+                          "y":  705,
+                          "different":  false,
+                          "first":  "#1671C5",
+                          "second":  "#1671C5",
+                          "x":  910
+                      },
+                      {
+                          "y":  705,
+                          "different":  true,
+                          "first":  "#D52D36",
+                          "second":  "#158248",
+                          "x":  1205
+                      }
+                  ]
+    },
+    {
+        "id":  "j",
+        "reworded":  "Count the envelopes whose two stamps are not the same color. Give only the number.",
+        "prompt":  "How many envelopes have two stamps of different colors? Answer with a number only.",
+        "image":  "envelopes-j.png",
+        "expected":  9,
+        "pairs":  [
+                      {
+                          "y":  25,
+                          "different":  true,
+                          "first":  "#158248",
+                          "second":  "#D52D36",
+                          "x":  25
+                      },
+                      {
+                          "y":  25,
+                          "different":  true,
+                          "first":  "#D52D36",
+                          "second":  "#E07212",
+                          "x":  320
+                      },
+                      {
+                          "y":  25,
+                          "different":  true,
+                          "first":  "#158248",
+                          "second":  "#E07212",
+                          "x":  615
+                      },
+                      {
+                          "y":  25,
+                          "different":  true,
+                          "first":  "#D52D36",
+                          "second":  "#E07212",
+                          "x":  910
+                      },
+                      {
+                          "y":  25,
+                          "different":  true,
+                          "first":  "#1671C5",
+                          "second":  "#E07212",
+                          "x":  1205
+                      },
+                      {
+                          "y":  365,
+                          "different":  false,
+                          "first":  "#D52D36",
+                          "second":  "#D52D36",
+                          "x":  25
+                      },
+                      {
+                          "y":  365,
+                          "different":  true,
+                          "first":  "#1671C5",
+                          "second":  "#D52D36",
+                          "x":  320
+                      },
+                      {
+                          "y":  365,
+                          "different":  false,
+                          "first":  "#E07212",
+                          "second":  "#E07212",
+                          "x":  615
+                      },
+                      {
+                          "y":  365,
+                          "different":  false,
+                          "first":  "#1671C5",
+                          "second":  "#1671C5",
+                          "x":  910
+                      },
+                      {
+                          "y":  365,
+                          "different":  true,
+                          "first":  "#E07212",
+                          "second":  "#158248",
+                          "x":  1205
+                      },
+                      {
+                          "y":  705,
+                          "different":  false,
+                          "first":  "#158248",
+                          "second":  "#158248",
+                          "x":  25
+                      },
+                      {
+                          "y":  705,
+                          "different":  true,
+                          "first":  "#D52D36",
+                          "second":  "#E07212",
+                          "x":  320
+                      },
+                      {
+                          "y":  705,
+                          "different":  false,
+                          "first":  "#D52D36",
+                          "second":  "#D52D36",
+                          "x":  615
+                      },
+                      {
+                          "y":  705,
+                          "different":  true,
+                          "first":  "#E07212",
+                          "second":  "#158248",
+                          "x":  910
+                      },
+                      {
+                          "y":  705,
+                          "different":  false,
+                          "first":  "#D52D36",
+                          "second":  "#D52D36",
+                          "x":  1205
+                      }
+                  ]
+    },
+    {
+        "id":  "k",
+        "reworded":  "Count the envelopes whose two stamps are not the same color. Give only the number.",
+        "prompt":  "How many envelopes have two stamps of different colors? Answer with a number only.",
+        "image":  "envelopes-k.png",
+        "expected":  6,
+        "pairs":  [
+                      {
+                          "y":  25,
+                          "different":  false,
+                          "first":  "#158248",
+                          "second":  "#158248",
+                          "x":  25
+                      },
+                      {
+                          "y":  25,
+                          "different":  false,
+                          "first":  "#D52D36",
+                          "second":  "#D52D36",
+                          "x":  320
+                      },
+                      {
+                          "y":  25,
+                          "different":  true,
+                          "first":  "#E07212",
+                          "second":  "#158248",
+                          "x":  615
+                      },
+                      {
+                          "y":  25,
+                          "different":  true,
+                          "first":  "#D52D36",
+                          "second":  "#1671C5",
+                          "x":  910
+                      },
+                      {
+                          "y":  25,
+                          "different":  false,
+                          "first":  "#E07212",
+                          "second":  "#E07212",
+                          "x":  1205
+                      },
+                      {
+                          "y":  365,
+                          "different":  false,
+                          "first":  "#158248",
+                          "second":  "#158248",
+                          "x":  25
+                      },
+                      {
+                          "y":  365,
+                          "different":  true,
+                          "first":  "#158248",
+                          "second":  "#D52D36",
+                          "x":  320
+                      },
+                      {
+                          "y":  365,
+                          "different":  false,
+                          "first":  "#D52D36",
+                          "second":  "#D52D36",
+                          "x":  615
+                      },
+                      {
+                          "y":  365,
+                          "different":  false,
+                          "first":  "#E07212",
+                          "second":  "#E07212",
+                          "x":  910
+                      },
+                      {
+                          "y":  365,
+                          "different":  true,
+                          "first":  "#1671C5",
+                          "second":  "#D52D36",
+                          "x":  1205
+                      },
+                      {
+                          "y":  705,
+                          "different":  false,
+                          "first":  "#158248",
+                          "second":  "#158248",
+                          "x":  25
+                      },
+                      {
+                          "y":  705,
+                          "different":  false,
+                          "first":  "#E07212",
+                          "second":  "#E07212",
+                          "x":  320
+                      },
+                      {
+                          "y":  705,
+                          "different":  false,
+                          "first":  "#1671C5",
+                          "second":  "#1671C5",
+                          "x":  615
+                      },
+                      {
+                          "y":  705,
+                          "different":  true,
+                          "first":  "#E07212",
+                          "second":  "#1671C5",
+                          "x":  910
+                      },
+                      {
+                          "y":  705,
+                          "different":  true,
+                          "first":  "#1671C5",
+                          "second":  "#158248",
+                          "x":  1205
+                      }
+                  ]
+    }
+]
