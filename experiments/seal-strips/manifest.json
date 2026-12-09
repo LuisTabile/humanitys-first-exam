@@ -1,0 +1,418 @@
+﻿[
+    {
+        "id":  "a",
+        "reworded":  "On which numbered strip does the black line miss all the blue stickers? Answer with only the number.",
+        "prompt":  "Which numbered paper strip can be cut along its black line without cutting any blue stickers? Answer with the number only.",
+        "image":  "strips-a.png",
+        "expected":  3,
+        "strips":  [
+                       {
+                           "hits":  1,
+                           "strip":  1,
+                           "line_y":  105,
+                           "points":  [
+                                          {
+                                              "y":  150,
+                                              "x":  277
+                                          },
+                                          {
+                                              "y":  105,
+                                              "x":  505
+                                          },
+                                          {
+                                              "y":  150,
+                                              "x":  757
+                                          }
+                                      ]
+                       },
+                       {
+                           "hits":  1,
+                           "strip":  2,
+                           "line_y":  295,
+                           "points":  [
+                                          {
+                                              "y":  295,
+                                              "x":  237
+                                          },
+                                          {
+                                              "y":  340,
+                                              "x":  526
+                                          },
+                                          {
+                                              "y":  250,
+                                              "x":  731
+                                          }
+                                      ]
+                       },
+                       {
+                           "hits":  0,
+                           "strip":  3,
+                           "line_y":  485,
+                           "points":  [
+                                          {
+                                              "y":  530,
+                                              "x":  234
+                                          },
+                                          {
+                                              "y":  440,
+                                              "x":  532
+                                          },
+                                          {
+                                              "y":  530,
+                                              "x":  747
+                                          }
+                                      ]
+                       },
+                       {
+                           "hits":  1,
+                           "strip":  4,
+                           "line_y":  675,
+                           "points":  [
+                                          {
+                                              "y":  630,
+                                              "x":  230
+                                          },
+                                          {
+                                              "y":  720,
+                                              "x":  521
+                                          },
+                                          {
+                                              "y":  675,
+                                              "x":  783
+                                          }
+                                      ]
+                       },
+                       {
+                           "hits":  1,
+                           "strip":  5,
+                           "line_y":  865,
+                           "points":  [
+                                          {
+                                              "y":  865,
+                                              "x":  267
+                                          },
+                                          {
+                                              "y":  820,
+                                              "x":  483
+                                          },
+                                          {
+                                              "y":  910,
+                                              "x":  733
+                                          }
+                                      ]
+                       }
+                   ]
+    },
+    {
+        "id":  "b",
+        "reworded":  "On which numbered strip does the black line miss all the blue stickers? Answer with only the number.",
+        "prompt":  "Which numbered paper strip can be cut along its black line without cutting any blue stickers? Answer with the number only.",
+        "image":  "strips-b.png",
+        "expected":  5,
+        "strips":  [
+                       {
+                           "hits":  1,
+                           "strip":  1,
+                           "line_y":  105,
+                           "points":  [
+                                          {
+                                              "y":  105,
+                                              "x":  276
+                                          },
+                                          {
+                                              "y":  60,
+                                              "x":  498
+                                          },
+                                          {
+                                              "y":  150,
+                                              "x":  734
+                                          }
+                                      ]
+                       },
+                       {
+                           "hits":  1,
+                           "strip":  2,
+                           "line_y":  295,
+                           "points":  [
+                                          {
+                                              "y":  250,
+                                              "x":  290
+                                          },
+                                          {
+                                              "y":  340,
+                                              "x":  502
+                                          },
+                                          {
+                                              "y":  295,
+                                              "x":  763
+                                          }
+                                      ]
+                       },
+                       {
+                           "hits":  1,
+                           "strip":  3,
+                           "line_y":  485,
+                           "points":  [
+                                          {
+                                              "y":  530,
+                                              "x":  251
+                                          },
+                                          {
+                                              "y":  485,
+                                              "x":  503
+                                          },
+                                          {
+                                              "y":  530,
+                                              "x":  763
+                                          }
+                                      ]
+                       },
+                       {
+                           "hits":  1,
+                           "strip":  4,
+                           "line_y":  675,
+                           "points":  [
+                                          {
+                                              "y":  630,
+                                              "x":  281
+                                          },
+                                          {
+                                              "y":  675,
+                                              "x":  515
+                                          },
+                                          {
+                                              "y":  630,
+                                              "x":  760
+                                          }
+                                      ]
+                       },
+                       {
+                           "hits":  0,
+                           "strip":  5,
+                           "line_y":  865,
+                           "points":  [
+                                          {
+                                              "y":  910,
+                                              "x":  239
+                                          },
+                                          {
+                                              "y":  820,
+                                              "x":  511
+                                          },
+                                          {
+                                              "y":  910,
+                                              "x":  769
+                                          }
+                                      ]
+                       }
+                   ]
+    },
+    {
+        "id":  "c",
+        "reworded":  "On which numbered strip does the black line miss all the blue stickers? Answer with only the number.",
+        "prompt":  "Which numbered paper strip can be cut along its black line without cutting any blue stickers? Answer with the number only.",
+        "image":  "strips-c.png",
+        "expected":  2,
+        "strips":  [
+                       {
+                           "hits":  1,
+                           "strip":  1,
+                           "line_y":  105,
+                           "points":  [
+                                          {
+                                              "y":  150,
+                                              "x":  290
+                                          },
+                                          {
+                                              "y":  60,
+                                              "x":  540
+                                          },
+                                          {
+                                              "y":  105,
+                                              "x":  755
+                                          }
+                                      ]
+                       },
+                       {
+                           "hits":  0,
+                           "strip":  2,
+                           "line_y":  295,
+                           "points":  [
+                                          {
+                                              "y":  250,
+                                              "x":  266
+                                          },
+                                          {
+                                              "y":  340,
+                                              "x":  498
+                                          },
+                                          {
+                                              "y":  250,
+                                              "x":  734
+                                          }
+                                      ]
+                       },
+                       {
+                           "hits":  1,
+                           "strip":  3,
+                           "line_y":  485,
+                           "points":  [
+                                          {
+                                              "y":  530,
+                                              "x":  254
+                                          },
+                                          {
+                                              "y":  440,
+                                              "x":  510
+                                          },
+                                          {
+                                              "y":  485,
+                                              "x":  738
+                                          }
+                                      ]
+                       },
+                       {
+                           "hits":  1,
+                           "strip":  4,
+                           "line_y":  675,
+                           "points":  [
+                                          {
+                                              "y":  630,
+                                              "x":  264
+                                          },
+                                          {
+                                              "y":  720,
+                                              "x":  497
+                                          },
+                                          {
+                                              "y":  675,
+                                              "x":  752
+                                          }
+                                      ]
+                       },
+                       {
+                           "hits":  1,
+                           "strip":  5,
+                           "line_y":  865,
+                           "points":  [
+                                          {
+                                              "y":  865,
+                                              "x":  289
+                                          },
+                                          {
+                                              "y":  820,
+                                              "x":  529
+                                          },
+                                          {
+                                              "y":  910,
+                                              "x":  785
+                                          }
+                                      ]
+                       }
+                   ]
+    },
+    {
+        "id":  "d",
+        "reworded":  "On which numbered strip does the black line miss all the blue stickers? Answer with only the number.",
+        "prompt":  "Which numbered paper strip can be cut along its black line without cutting any blue stickers? Answer with the number only.",
+        "image":  "strips-d.png",
+        "expected":  4,
+        "strips":  [
+                       {
+                           "hits":  1,
+                           "strip":  1,
+                           "line_y":  105,
+                           "points":  [
+                                          {
+                                              "y":  105,
+                                              "x":  236
+                                          },
+                                          {
+                                              "y":  60,
+                                              "x":  527
+                                          },
+                                          {
+                                              "y":  150,
+                                              "x":  754
+                                          }
+                                      ]
+                       },
+                       {
+                           "hits":  1,
+                           "strip":  2,
+                           "line_y":  295,
+                           "points":  [
+                                          {
+                                              "y":  295,
+                                              "x":  280
+                                          },
+                                          {
+                                              "y":  340,
+                                              "x":  515
+                                          },
+                                          {
+                                              "y":  250,
+                                              "x":  736
+                                          }
+                                      ]
+                       },
+                       {
+                           "hits":  1,
+                           "strip":  3,
+                           "line_y":  485,
+                           "points":  [
+                                          {
+                                              "y":  530,
+                                              "x":  264
+                                          },
+                                          {
+                                              "y":  485,
+                                              "x":  529
+                                          },
+                                          {
+                                              "y":  530,
+                                              "x":  734
+                                          }
+                                      ]
+                       },
+                       {
+                           "hits":  0,
+                           "strip":  4,
+                           "line_y":  675,
+                           "points":  [
+                                          {
+                                              "y":  630,
+                                              "x":  282
+                                          },
+                                          {
+                                              "y":  720,
+                                              "x":  484
+                                          },
+                                          {
+                                              "y":  630,
+                                              "x":  736
+                                          }
+                                      ]
+                       },
+                       {
+                           "hits":  1,
+                           "strip":  5,
+                           "line_y":  865,
+                           "points":  [
+                                          {
+                                              "y":  910,
+                                              "x":  269
+                                          },
+                                          {
+                                              "y":  820,
+                                              "x":  491
+                                          },
+                                          {
+                                              "y":  865,
+                                              "x":  749
+                                          }
+                                      ]
+                       }
+                   ]
+    }
+]

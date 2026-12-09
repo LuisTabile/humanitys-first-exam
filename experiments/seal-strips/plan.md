@@ -1,0 +1,3 @@
+# Experiment plan
+
+Create four original visual variants of a simple everyday packing task: five numbered strips of paper have printed cut lines and blue stickers; determine which one strip can be cut along its printed line without cutting a sticker. In each image, four lines clearly cross a sticker and one line clearly misses every sticker. The correct strip number changes between variants. Render from explicit geometry and check the answers independently. Screen with separate, no-tool Gemini calls at temperature 1, then repeat errors across layouts and wording. Review the public HFE prompts/images and relevant outside sources. A successful model test does not replace human or originality review.
