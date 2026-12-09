@@ -22,7 +22,7 @@ For B, all eight responses were 15. For D, the original responses were 14, 14, 1
 ## Remaining checks
 
 - Four independent adults must solve the candidate without tools, with answers and times recorded. At least three correct is the stated target.
-- The 112 public prompts were checked for exact duplication and relevant keyword matches; see `originality-review.md`. A visual comparison of all public images and a wider prior-art review remain outstanding. Originality is not established.
+- All public HFE image files were visually screened at contact-sheet scale and 112 prompts checked for exact duplication. External sources include closely related letter-matrix counting and E/F identification tasks; see `originality-review.md`. The candidate has a significant originality risk.
 - The scripts and assets remain local unless explicitly pushed. Publishing a candidate before selection can create a contamination risk.
 - The free-tier service may use submitted content to improve its products under Google's terms. This creates possible exposure even though the task was initially local.
 - Do not submit the candidate as competition-ready before completing the checks above.
