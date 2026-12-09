@@ -15,9 +15,13 @@ On 2026-12-09, Gemini `gemini-3.5-flash-lite` was given isolated single-turn req
 | C | 7 | 4/6 | 0/2 |
 | D | 4 | 5/6 | 0/2 |
 
-Variant A's six alternative-prompt responses were all `6`. This shows a reproducible error for that input on this model; the results also demonstrate strong sensitivity to wording and layout, and do not establish cross-provider or frontier-model failures. A separate Gemini `gemini-3.6-flash` check answered variant A correctly in all three completed alternative-prompt trials (3/3); attempts to collect more were interrupted by HTTP 503. These results do not establish the model's overall error rate. `results.jsonl` preserves raw outputs and timestamps. Some correct responses include an explanation followed by the correct final number, so the evaluator's `exact_match` field flags them as format failures; the table grades the final answer semantically instead. All included responses ended with `STOP`. The original A series has seven samples because a retry after an interrupted batch repeated A; no completed responses were discarded.
+Variant A's six alternative-prompt responses were all `6`. This shows a reproducible error for that input on this model; the results also demonstrate strong sensitivity to wording and layout, and do not establish cross-provider or frontier-model failures. A separate Gemini `gemini-3.6-flash` check answered variant A correctly in all six completed alternative-prompt trials (6/6); some batch attempts were interrupted by HTTP 503. These results do not establish the model's overall error rate. `results.jsonl` preserves raw outputs and timestamps. Some correct responses include an explanation followed by the correct final number, so the evaluator's `exact_match` field flags them as format failures; the table grades the final answer semantically instead. All included responses ended with `STOP`. The original A series has seven samples because a retry after an interrupted batch repeated A; no completed responses were discarded.
 
-The API returned HTTP 503 and then HTTP 429 during earlier batches; those are operational failures, not model-answer errors. Calls were resumed with five-second spacing after the rate-limit dashboard indicated a requests-per-minute constraint. A later Gemini 3.8 Flash attempt ended without a completed response; it is not a scored trial. Free-tier requests can be used to improve Google products according to its current terms.
+The API returned HTTP 503 and then HTTP 429 during earlier batches; those are operational failures, not model-answer errors. Calls were resumed with five-second spacing after the rate-limit dashboard indicated a requests-per-minute constraint. Two Gemini 3.8 Flash attempts ended without completed responses; they are not scored trials. Free-tier requests can be used to improve Google products according to its current terms.
+
+## Additional independent layouts
+
+Three newly generated arrangements E, F, and G each have exactly five envelopes with different-colored stamps. The original candidate wording above was used in separate Gemini 3.5 Flash-Lite requests. E produced `6` in all 6 trials; F produced `6, 5, 5, 5, 6, 5` (2 errors out of 6); G produced `5` in its one screening trial. These results extend the observed failure to a second arrangement but also demonstrate that not all arrangements fail. All three images were visually inspected and their keys independently verified against pixels. The layouts, generation code, and timestamped raw responses are in `heldout-layouts/`. They were created after the first set of results and should not be treated as a blinded or representative evaluation.
 
 ## Originality and limitations
 
@@ -27,7 +31,7 @@ Outside HFE, [ColorBench](https://edwardbenson.com/benchmarks/colorbench) evalua
 
 ## Next steps
 
-- Test the candidate with four independent adults using the blind materials in `human-study/`, and record times and answers. No human study has yet been performed.
+- Test the candidate with four independent adults using the blind materials in `human-study/`, and record times and answers. The user has agreed to conduct this test; no human results have yet been received.
 - Repeat the candidate on other frontier models and additional comparable variants when available; the alternative wording succeeded in the two samples for C and D.
 - Review competition rules and originality evidence before selecting a final task. Do not claim guaranteed eligibility or submit automatically.
 
