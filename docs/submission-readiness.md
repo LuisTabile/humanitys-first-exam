@@ -1,0 +1,44 @@
+# HFE Submission Readiness
+
+**Last checked:** 2026-12-09  
+**Status:** The Kaggle submission workflow is unlocked and the task form is usable. No task has been submitted for scoring.
+
+## What Kaggle requires
+
+The submission form collects:
+
+- A prompt of at most 500 characters.
+- An optional image attachment.
+- Success criteria for an LLM judge. Models do not see these criteria.
+- One task type tag: Math, Reasoning, Spatial & Positional, Vision, or Others.
+- A task description of at most 500 characters.
+
+The Kaggle task page also asks contributors to check that a friend solves the task in under two minutes without tools and agrees with the answer; that there is one unambiguous answer; that frontier models fail on repeated trials and across surface changes; that the image is legible and free of confusing artifacts; and that the idea is original. The on-page workflow is **Test in the sandbox → Submit to score → Pick your best 2**. The sandbox runs three frontier models. The page showed a deadline of **December 15, 2026, 8:59 PM GMT-3**, five scoring submissions remaining for the day, and up to two tasks to select for final evaluation.
+
+The contributor agreement was accepted with the user's explicit authorization, and the user's identity verification was completed by the user. The authenticated account can now open the task form.
+
+## Sandbox triage completed
+
+Three existing candidates were tested in the Kaggle sandbox. Each received the reference answer from all three displayed models:
+
+| Candidate | Prompt family | Reference | Gemini 4 Hydrogen | Claude Sonnet 5.5 | GPT-6.2 Sol |
+|---|---|---:|---:|---:|---:|
+| `inverted-labels` C | Count upside-down labels on upright jars | 5 | 5 | 5 | 5 |
+| `cup-spoon-sides` B | Count place settings where spoon and handle are on the same side | 5 | 5 | 5 | 5 |
+| `clock-dots` C | Count clocks whose long hand points to the red dot | 5 | 5 | 5 | 5 |
+
+These are single sandbox runs per model and candidate. They are useful screening evidence, not reliability estimates. The Kaggle UI showed the daily sandbox quota decrease from `$10.00` to `$9.96` after these three runs. Earlier Gemini 3.5 Flash-Lite runs had repeated errors on some candidates, but the stronger models in this sandbox answered these trials correctly. None of these three candidates currently satisfies the frontier-model failure criterion.
+
+The clock candidate is left staged in the authenticated form for review, with its image, prompt, reference-answer criteria, Vision tag, and description. **Do not click `Submit to score` for this draft:** all three sandbox models answered it correctly. The other two candidates also remain unsuitable based on the current evidence.
+
+## Remaining work before sending a competitive task
+
+1. Develop or select a candidate that causes at least one clear error among frontier models, then repeat the test and check equivalent rewordings and changed surface details. Existing Gemini Lite failures alone are insufficient because the Kaggle sandbox models answered the screened examples correctly.
+2. Have four independent adults who have not seen the task solve the exact candidate. Record raw answers and elapsed time; target at least three correct within about two minutes. The prepared envelope study is still awaiting the user's results; no human results are recorded for these sandbox candidates.
+3. Check the final image at normal size and independently verify its answer key. Preserve the prompt, image, criteria, and description together as the final version.
+4. Conduct a targeted originality review against the public HFE split and relevant outside sources. The public split review is partial and cannot establish uniqueness against private tasks or other submissions.
+5. Once those checks support the candidate, use **Submit to score**. A successful score is a separate step from selecting up to two tasks for final evaluation in **My Tasks**.
+
+## Reproduction and evidence
+
+The source tasks, image generators, answer manifests, pixel verifiers, and prior Gemini responses are stored under [`../experiments/`](../experiments/). Run the candidate-specific `test.py` or `test.ps1` to verify generated images against their manifests. Sandbox responses were observed in the authenticated Kaggle task form on 2026-12-09; this document is a manual summary of those UI results.
