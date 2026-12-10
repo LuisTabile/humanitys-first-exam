@@ -1,7 +1,7 @@
 # HFE Submission Readiness
 
 **Last checked:** 2026-12-09  
-**Status:** The Kaggle submission workflow is unlocked and the task form is usable. No task has been submitted for scoring.
+**Status:** The Kaggle form requirements have been reviewed. No task has been submitted for scoring.
 
 ## What Kaggle requires
 
@@ -15,8 +15,6 @@ The submission form collects:
 
 The Kaggle task page also asks contributors to check that a friend solves the task in under two minutes without tools and agrees with the answer; that there is one unambiguous answer; that frontier models fail on repeated trials and across surface changes; that the image is legible and free of confusing artifacts; and that the idea is original. The on-page workflow is **Test in the sandbox → Submit to score → Pick your best 2**. The sandbox runs three frontier models. The page showed a deadline of **December 15, 2026, 8:59 PM GMT-3**, five scoring submissions remaining for the day, and up to two tasks to select for final evaluation.
 
-The contributor agreement was accepted with the user's explicit authorization, and the user's identity verification was completed by the user. The authenticated account can now open the task form.
-
 ## Sandbox triage completed
 
 Three existing candidates were tested in the Kaggle sandbox. Each received the reference answer from all three displayed models:
@@ -29,7 +27,7 @@ Three existing candidates were tested in the Kaggle sandbox. Each received the r
 
 These are single sandbox runs per model and candidate. They are useful screening evidence, not reliability estimates. The Kaggle UI showed the daily sandbox quota decrease from `$10.00` to `$9.96` after these three runs. Earlier Gemini 3.5 Flash-Lite runs had repeated errors on some candidates, but the stronger models in this sandbox answered these trials correctly. None of these three candidates currently satisfies the frontier-model failure criterion.
 
-The clock candidate is left staged in the authenticated form for review, with its image, prompt, reference-answer criteria, Vision tag, and description. **Do not click `Submit to score` for this draft:** all three sandbox models answered it correctly. The other two candidates also remain unsuitable based on the current evidence.
+The clock candidate is not recommended for submission because all three sandbox models answered it correctly in this screen. The other two candidates also remain unsuitable based on the current evidence.
 
 ## Remaining work before sending a competitive task
 

@@ -1,4 +1,6 @@
-# HFE task design and implementation plan
+# Initial Card-Border Pilot Plan
+
+This plan applies to the initial card-border pilot in the repository root. New task families are planned and documented in their own directories under `experiments/`.
 
 ## Goal
 Create original, everyday visual tasks with unambiguous answers and record evidence before recommending a submission.
