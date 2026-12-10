@@ -1,7 +1,7 @@
 # HFE Submission Readiness
 
 **Last checked:** 2026-12-10
-**Status:** The clock-alignment task completed with no failures. A new woven-mat candidate produced one wrong answer in the Kaggle sandbox and has been submitted for scoring; that scoring run is still pending. No task is selected for final evaluation.
+**Status:** The clock-alignment task completed with no failures. The woven-mat task completed Kaggle scoring with one of three models failing. No task is selected for final evaluation.
 
 ## What Kaggle requires
 
@@ -35,7 +35,7 @@ The new [`gift-tag pilot`](../experiments/gift-self-addressing/README.md) asks w
 
 ## Woven-mat over-under candidate
 
-The [`woven-mat pilot`](../experiments/weave-over-under/README.md) asks how many crossings show the red strand passing over the blue strand. In 14 completed Gemini 3.5 Flash-Lite calls across four layouts and two wordings, every answer was incorrect; on layout C (reference `30`), all six repeated calls were wrong (`28` five times and `24` once). In the Kaggle sandbox, Gemini 4 Hydrogen answered `37`, while Claude Sonnet 5.5 and GPT-6.2 Sol answered `30`. The task was then submitted to scoring as `count-the-visible.zip`; the run was still `Running` when last checked. This is the first observed frontier-model error for this candidate, but official scored results and four-person human validation remain pending. The public HFE prompt text did not reveal a weaving task, while published work on line-intersection counting and visual string tracing presents a mechanism-level originality risk.
+The [`woven-mat pilot`](../experiments/weave-over-under/README.md) asks how many crossings show the red strand passing over the blue strand. In 14 completed Gemini 3.5 Flash-Lite calls across four layouts and two wordings, every answer was incorrect; on layout C (reference `30`), all six repeated calls were wrong (`28` five times and `24` once). Kaggle sandbox screening returned `37` from Gemini 4 Hydrogen and `30` from the other two models. The task was submitted as `count-the-visible.zip` and completed with **1 of 3 models failing overall**. Gemini 4 Hydrogen returned `36`, `36`, and `34` on attempts 1–3, then `30` on attempt 4; Claude Sonnet 5.5 and GPT-6.2 Sol returned `30` in every attempt. The complete observations are in [`kaggle-scoring.json`](../experiments/weave-over-under/kaggle-scoring.json). Four-person human validation remains pending. The public HFE prompt text did not reveal a weaving task, while published work on line-intersection counting and visual string tracing presents a mechanism-level originality risk.
 
 ## Kaggle scoring result
 

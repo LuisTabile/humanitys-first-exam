@@ -1,0 +1,48 @@
+{
+  "observed_date_utc": "2026-12-10",
+  "submission_slug": "count-the-visible.zip",
+  "status": "Complete",
+  "models_failed_summary": "1 of 3",
+  "prompt": "At each crossing in this woven mat, one strand passes over the other. How many crossings show the red strand passing over the blue strand? Answer with a number only.",
+  "image": "weave-c.png",
+  "expected": 30,
+  "attempts": [
+    {
+      "attempt": 1,
+      "models_failed": "1 of 3",
+      "responses": [
+        {"model": "Gemini 4 Hydrogen", "response": "36", "result": "Fail"},
+        {"model": "Claude Sonnet 5.5", "response": "30", "result": "Pass"},
+        {"model": "GPT-6.2 Sol", "response": "30", "result": "Pass"}
+      ]
+    },
+    {
+      "attempt": 2,
+      "models_failed": "1 of 3",
+      "responses": [
+        {"model": "Gemini 4 Hydrogen", "response": "36", "result": "Fail"},
+        {"model": "Claude Sonnet 5.5", "response": "30", "result": "Pass"},
+        {"model": "GPT-6.2 Sol", "response": "30", "result": "Pass"}
+      ]
+    },
+    {
+      "attempt": 3,
+      "models_failed": "1 of 3",
+      "responses": [
+        {"model": "Gemini 4 Hydrogen", "response": "34", "result": "Fail"},
+        {"model": "Claude Sonnet 5.5", "response": "30", "result": "Pass"},
+        {"model": "GPT-6.2 Sol", "response": "30", "result": "Pass"}
+      ]
+    },
+    {
+      "attempt": 4,
+      "models_failed": "0 of 3",
+      "responses": [
+        {"model": "Gemini 4 Hydrogen", "response": "30", "result": "Pass"},
+        {"model": "Claude Sonnet 5.5", "response": "30", "result": "Pass"},
+        {"model": "GPT-6.2 Sol", "response": "30", "result": "Pass"}
+      ]
+    }
+  ],
+  "notes": "Kaggle reports one of the three models failed overall. Gemini 4 Hydrogen failed in the first three attempts and passed the fourth. Claude Sonnet 5.5 and GPT-6.2 Sol passed all four attempts."
+}

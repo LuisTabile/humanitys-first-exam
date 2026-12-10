@@ -2,7 +2,7 @@
 
 ## Status
 
-**Submitted to Kaggle scoring.** The initial Kaggle sandbox returned one wrong answer from Gemini 4 Hydrogen (`37` instead of `30`); Claude Sonnet 5.5 and GPT-6.2 Sol answered correctly. The separate Submit to score job is still running. Human validation also remains pending.
+**Scored by Kaggle with one of three models failing.** Gemini 4 Hydrogen missed the reference answer in three of four scoring attempts. Claude Sonnet 5.5 and GPT-6.2 Sol answered correctly in all four attempts. Human validation remains pending.
 
 ## Task
 
@@ -30,7 +30,7 @@ A four-person protocol is prepared in [`human-study/facilitator/protocol.md`](hu
 
 ### Kaggle
 
-The task uses layout C, the original prompt, answer criterion `30`, and the `Vision` tag. The [sandbox record](kaggle-sandbox.json) preserves its first responses. Kaggle marked the separate submission `count-the-visible.zip` as running when last checked; no completed scoring result is recorded yet.
+The task uses layout C, the original prompt, answer criterion `30`, and the `Vision` tag. The [sandbox record](kaggle-sandbox.json) preserves its first responses, and [`kaggle-scoring.json`](kaggle-scoring.json) preserves the four completed scoring attempts. Kaggle reports one of three models failed overall; Gemini 4 Hydrogen failed three times and passed once. The task is not selected for final evaluation.
 
 Gemini screening uses stateless image-and-prompt calls at temperature 1.0. It is a low-cost filter only; official Kaggle model failures must be established through the Kaggle scoring flow. API timeouts and quota errors are recorded as service errors and do not count as incorrect answers.
 
