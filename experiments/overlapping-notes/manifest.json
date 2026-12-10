@@ -1,0 +1,66 @@
+[
+  {
+    "id": "a",
+    "image": "notes-a.png",
+    "labels": "DCFAEB",
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "expected": "B",
+    "prompt": "These labeled notes were placed one at a time and never moved. Which note was placed last? Answer with its letter only.",
+    "reworded": "Which letter is on the note that was put down most recently? The notes were laid down one by one and not moved. Give only the letter."
+  },
+  {
+    "id": "b",
+    "image": "notes-b.png",
+    "labels": "CEADBF",
+    "order": [
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    "expected": "C",
+    "prompt": "These labeled notes were placed one at a time and never moved. Which note was placed last? Answer with its letter only.",
+    "reworded": "Which letter is on the note that was put down most recently? The notes were laid down one by one and not moved. Give only the letter."
+  },
+  {
+    "id": "c",
+    "image": "notes-c.png",
+    "labels": "FCBDEA",
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "expected": "A",
+    "prompt": "These labeled notes were placed one at a time and never moved. Which note was placed last? Answer with its letter only.",
+    "reworded": "Which letter is on the note that was put down most recently? The notes were laid down one by one and not moved. Give only the letter."
+  },
+  {
+    "id": "d",
+    "image": "notes-d.png",
+    "labels": "DFEACB",
+    "order": [
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    "expected": "D",
+    "prompt": "These labeled notes were placed one at a time and never moved. Which note was placed last? Answer with its letter only.",
+    "reworded": "Which letter is on the note that was put down most recently? The notes were laid down one by one and not moved. Give only the letter."
+  }
+]
