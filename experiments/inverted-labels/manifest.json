@@ -1,0 +1,52 @@
+[
+  {
+    "id": "a",
+    "image": "jars-a.png",
+    "inverted": [
+      1,
+      4,
+      5,
+      8
+    ],
+    "expected": 4,
+    "prompt": "All the jars are upright. How many of their HONEY labels are upside down? Answer with a number only.",
+    "reworded": "Count the labels that are upside down on the upright jars. Give only the number."
+  },
+  {
+    "id": "b",
+    "image": "jars-b.png",
+    "inverted": [
+      0,
+      3,
+      7
+    ],
+    "expected": 3,
+    "prompt": "All the jars are upright. How many of their HONEY labels are upside down? Answer with a number only.",
+    "reworded": "Count the labels that are upside down on the upright jars. Give only the number."
+  },
+  {
+    "id": "c",
+    "image": "jars-c.png",
+    "inverted": [
+      2,
+      4,
+      6,
+      8,
+      9
+    ],
+    "expected": 5,
+    "prompt": "All the jars are upright. How many of their HONEY labels are upside down? Answer with a number only.",
+    "reworded": "Count the labels that are upside down on the upright jars. Give only the number."
+  },
+  {
+    "id": "d",
+    "image": "jars-d.png",
+    "inverted": [
+      1,
+      6
+    ],
+    "expected": 2,
+    "prompt": "All the jars are upright. How many of their HONEY labels are upside down? Answer with a number only.",
+    "reworded": "Count the labels that are upside down on the upright jars. Give only the number."
+  }
+]
