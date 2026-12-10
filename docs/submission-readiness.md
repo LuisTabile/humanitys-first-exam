@@ -1,7 +1,7 @@
 # HFE Submission Readiness
 
 **Last checked:** 2026-12-09  
-**Status:** The Kaggle form requirements have been reviewed. No task has been submitted for scoring.
+**Status:** The clock-alignment candidate was submitted for scoring and completed four evaluation attempts. It produced no model failures, and no task is selected for final evaluation.
 
 ## What Kaggle requires
 
@@ -29,6 +29,19 @@ These are single sandbox runs per model and candidate. They are useful screening
 
 The clock candidate is not recommended for submission because all three sandbox models answered it correctly in this screen. The other two candidates also remain unsuitable based on the current evidence.
 
+## Kaggle scoring result
+
+The clock-alignment item, `each-clock-face-has-one-red.zip`, was subsequently submitted using **Submit to score**. Kaggle marked the run `Success` and `Complete`, with **0 of 3 models failed**. The evaluation history contains four attempts:
+
+| Attempt | Gemini 4 Hydrogen | Claude Sonnet 5.5 | GPT-6.2 Sol | Failures |
+|---:|---|---|---|---:|
+| 1 | PASS (`5`) | PASS (`5`) | PASS (`5`) | 0/3 |
+| 2 | PASS (`5`) | PASS (`5`) | PASS (`5`) | 0/3 |
+| 3 | PASS (`5`) | PASS (`5`) | PASS (`5`) | 0/3 |
+| 4 | PASS (`5`) | PASS (`5`) | PASS (`5`) | 0/3 |
+
+Across the four attempts, that is **0 failures in 12 model checks**. In this interface, `Success` describes successful completion of the scoring run; it does not mean that the task satisfied the benchmark's model-failure criterion or was accepted for final evaluation. The task dashboard showed **0/2 selected** for final evaluation when checked. This candidate should therefore remain marked not ready.
+
 ## Remaining work before sending a competitive task
 
 1. Develop or select a candidate that causes at least one clear error among frontier models, then repeat the test and check equivalent rewordings and changed surface details. Existing Gemini Lite failures alone are insufficient because the Kaggle sandbox models answered the screened examples correctly.
@@ -39,4 +52,4 @@ The clock candidate is not recommended for submission because all three sandbox 
 
 ## Reproduction and evidence
 
-The source tasks, image generators, answer manifests, pixel verifiers, and prior Gemini responses are stored under [`../experiments/`](../experiments/). Run the candidate-specific `test.py` or `test.ps1` to verify generated images against their manifests. Sandbox responses were observed in the authenticated Kaggle task form on 2026-12-09; this document is a manual summary of those UI results.
+The source tasks, image generators, answer manifests, pixel verifiers, and prior Gemini responses are stored under [`../experiments/`](../experiments/). Run the candidate-specific `test.py` or `test.ps1` to verify generated images against their manifests. Sandbox and scoring responses were observed in the authenticated Kaggle task form on 2026-12-09; this document is a manual summary of those UI results.
