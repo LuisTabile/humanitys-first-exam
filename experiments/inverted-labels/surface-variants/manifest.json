@@ -1,0 +1,60 @@
+[
+  {
+    "id": "e",
+    "image": "jars-e.png",
+    "word": "APPLE",
+    "inverted": [
+      0,
+      2,
+      5,
+      7
+    ],
+    "expected": 4,
+    "prompt": "Count the labels that are upside down on the upright jars. Give only the number.",
+    "reworded": "How many jars have upside-down labels? Answer with a number only."
+  },
+  {
+    "id": "f",
+    "image": "jars-f.png",
+    "word": "COCOA",
+    "inverted": [
+      1,
+      3,
+      4,
+      6,
+      9
+    ],
+    "expected": 5,
+    "prompt": "Count the labels that are upside down on the upright jars. Give only the number.",
+    "reworded": "How many jars have upside-down labels? Answer with a number only."
+  },
+  {
+    "id": "g",
+    "image": "jars-g.png",
+    "word": "OLIVE",
+    "inverted": [
+      0,
+      3,
+      8
+    ],
+    "expected": 3,
+    "prompt": "Count the labels that are upside down on the upright jars. Give only the number.",
+    "reworded": "How many jars have upside-down labels? Answer with a number only."
+  },
+  {
+    "id": "h",
+    "image": "jars-h.png",
+    "word": "LEMON",
+    "inverted": [
+      1,
+      2,
+      4,
+      5,
+      7,
+      8
+    ],
+    "expected": 6,
+    "prompt": "Count the labels that are upside down on the upright jars. Give only the number.",
+    "reworded": "How many jars have upside-down labels? Answer with a number only."
+  }
+]

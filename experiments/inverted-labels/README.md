@@ -28,6 +28,10 @@ For the alternative wording, all six C responses were `1`; A responses were `2` 
 
 On layout C, three Gemini 3.5 Flash-Lite requests using the original prompt with only `HONEY` removed all returned `5` (0/3 errors). Three requests using the alternative prompt with only `HONEY` added returned `3`, `6`, and `6` (3/3 errors). All were independent requests with the same image and evaluation settings. This small exploratory comparison does not isolate which remaining wording difference matters, but it does not support the hypothesis that including the word `HONEY` alone explains the original-versus-alternative contrast.
 
+Three further phrasings were screened on layout C, three requests each. “How many jars have upside-down labels? Answer with a number only.” had 0/3 errors; “Count the upside-down labels. Give only the number.” had 0/3; and “How many of the labels are upside down? Answer with a number only.” had 1/3 (one response `6`, two `5`). These results strengthen the evidence of prompt sensitivity rather than demonstrating a robust failure across equivalent phrasings.
+
+Newly generated product names, colors, and inverted positions are evaluated in [`surface-variants/`](surface-variants/README.md). The COCOA image produced 5/6 errors for the earlier problematic wording but 0/3 for another wording. These variants were generated after seeing the first results and do not constitute a blinded sample.
+
 An attempted batch of further Gemini 3.8 Flash low-thinking requests returned HTTP 429 before any completed answer. A separate Gemini 3.6 Flash follow-up completed one additional correct response and then returned HTTP 429, leaving two correct responses in total for that model and wording. These are operational limits, not model-answer errors; no further attempts were made in either batch.
 
 ## Preliminary originality review
