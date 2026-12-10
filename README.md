@@ -18,6 +18,7 @@ The clock-alignment candidate was later submitted to Kaggle for scoring. Kaggle 
 | Inverted jar labels | Gemini 3.5 Flash-Lite repeatedly missed selected alternative-prompt layouts, with strong wording sensitivity. The Gemini 3.6/3.8 samples and all three Kaggle sandbox answers on layout C were correct. | Not ready; prompt sensitivity and lack of frontier failures. |
 | Clock and red-dot alignment | Gemini 3.5 Flash-Lite repeatedly missed layout C. Kaggle scoring later produced 0 failures across four attempts (12 model checks); all answers were 5. | Not ready; no observed frontier failure. |
 | Envelope stamp pairs | Gemini 3.5 Flash-Lite repeatedly missed some layouts and wordings; tested Gemini 3.6 and 3.8 Flash samples were correct. | Not ready; the four-person study is pending and stronger-model failures are unproven. |
+| Gift-tag self-addressing | Gemini 3.5 Flash-Lite sometimes guessed a tag under an assertive false-premise prompt, but answered every clear paraphrase and all sixteen-tag trials correctly. | Discarded as a lead candidate; failures were wording-sensitive and no frontier-model failure was observed. See [`gift-tag pilot`](experiments/gift-self-addressing/README.md). |
 | Letter grid | Gemini 3.5 Flash-Lite missed several layouts in a small sample. | Parked; the originality review identifies related precedents and no human study is recorded. |
 | Sticker and paper-strip tasks | Some small-model errors were observed in selected layouts. | Parked because of close prior art, no failures, or both; see each experiment's README. |
 

@@ -1,0 +1,2158 @@
+[
+  {
+    "id": "a",
+    "image": "gift-tags-a.png",
+    "tags": [
+      {
+        "number": 1,
+        "from": "ALEX",
+        "to": "BLAIR"
+      },
+      {
+        "number": 2,
+        "from": "BLAIR",
+        "to": "CASEY"
+      },
+      {
+        "number": 3,
+        "from": "CASEY",
+        "to": "DEVON"
+      },
+      {
+        "number": 4,
+        "from": "DEVON",
+        "to": "EMERY"
+      },
+      {
+        "number": 5,
+        "from": "EMERY",
+        "to": "FRANKIE"
+      },
+      {
+        "number": 6,
+        "from": "FRANKIE",
+        "to": "GRAY"
+      },
+      {
+        "number": 7,
+        "from": "GRAY",
+        "to": "HARPER"
+      },
+      {
+        "number": 8,
+        "from": "HARPER",
+        "to": "JORDAN"
+      },
+      {
+        "number": 9,
+        "from": "JORDAN",
+        "to": "KAI"
+      },
+      {
+        "number": 10,
+        "from": "KAI",
+        "to": "LANE"
+      },
+      {
+        "number": 11,
+        "from": "LANE",
+        "to": "MICAH"
+      },
+      {
+        "number": 12,
+        "from": "MICAH",
+        "to": "NOAH"
+      },
+      {
+        "number": 13,
+        "from": "NOAH",
+        "to": "OWEN"
+      },
+      {
+        "number": 14,
+        "from": "OWEN",
+        "to": "REESE"
+      },
+      {
+        "number": 15,
+        "from": "REESE",
+        "to": "SAGE"
+      },
+      {
+        "number": 16,
+        "from": "SAGE",
+        "to": "ALEX"
+      }
+    ],
+    "text_fields": [
+      {
+        "x": 55,
+        "y": 188,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 222,
+        "text": "ALEX",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 320,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 354,
+        "text": "BLAIR",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 188,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 222,
+        "text": "BLAIR",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 320,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 354,
+        "text": "CASEY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 188,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 222,
+        "text": "CASEY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 320,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 354,
+        "text": "DEVON",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 188,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 222,
+        "text": "DEVON",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 320,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 354,
+        "text": "EMERY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 563,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 597,
+        "text": "EMERY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 695,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 729,
+        "text": "FRANKIE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 563,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 597,
+        "text": "FRANKIE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 695,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 729,
+        "text": "GRAY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 563,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 597,
+        "text": "GRAY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 695,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 729,
+        "text": "HARPER",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 563,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 597,
+        "text": "HARPER",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 695,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 729,
+        "text": "JORDAN",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 938,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 972,
+        "text": "JORDAN",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 1070,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 1104,
+        "text": "KAI",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 938,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 972,
+        "text": "KAI",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 1070,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 1104,
+        "text": "LANE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 938,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 972,
+        "text": "LANE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 1070,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 1104,
+        "text": "MICAH",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 938,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 972,
+        "text": "MICAH",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 1070,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 1104,
+        "text": "NOAH",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 1313,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 1347,
+        "text": "NOAH",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 1445,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 1479,
+        "text": "OWEN",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 1313,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 1347,
+        "text": "OWEN",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 1445,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 1479,
+        "text": "REESE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 1313,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 1347,
+        "text": "REESE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 1445,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 1479,
+        "text": "SAGE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 1313,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 1347,
+        "text": "SAGE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 1445,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 1479,
+        "text": "ALEX",
+        "size": 32,
+        "fill": "#18212b"
+      }
+    ],
+    "expected": "None",
+    "prompt": "Exactly one of these gifts is from someone to themselves. Which numbered gift is it?",
+    "reworded": "One numbered tag lists the same person as giver and recipient. What is that tag's number?"
+  },
+  {
+    "id": "b",
+    "image": "gift-tags-b.png",
+    "tags": [
+      {
+        "number": 1,
+        "from": "FRANKIE",
+        "to": "ALEX"
+      },
+      {
+        "number": 2,
+        "from": "GRAY",
+        "to": "BLAIR"
+      },
+      {
+        "number": 3,
+        "from": "HARPER",
+        "to": "CASEY"
+      },
+      {
+        "number": 4,
+        "from": "JORDAN",
+        "to": "DEVON"
+      },
+      {
+        "number": 5,
+        "from": "KAI",
+        "to": "EMERY"
+      },
+      {
+        "number": 6,
+        "from": "LANE",
+        "to": "FRANKIE"
+      },
+      {
+        "number": 7,
+        "from": "MICAH",
+        "to": "GRAY"
+      },
+      {
+        "number": 8,
+        "from": "NOAH",
+        "to": "HARPER"
+      },
+      {
+        "number": 9,
+        "from": "OWEN",
+        "to": "JORDAN"
+      },
+      {
+        "number": 10,
+        "from": "REESE",
+        "to": "KAI"
+      },
+      {
+        "number": 11,
+        "from": "SAGE",
+        "to": "LANE"
+      },
+      {
+        "number": 12,
+        "from": "ALEX",
+        "to": "MICAH"
+      },
+      {
+        "number": 13,
+        "from": "BLAIR",
+        "to": "NOAH"
+      },
+      {
+        "number": 14,
+        "from": "CASEY",
+        "to": "OWEN"
+      },
+      {
+        "number": 15,
+        "from": "DEVON",
+        "to": "REESE"
+      },
+      {
+        "number": 16,
+        "from": "EMERY",
+        "to": "SAGE"
+      }
+    ],
+    "text_fields": [
+      {
+        "x": 55,
+        "y": 188,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 222,
+        "text": "FRANKIE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 320,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 354,
+        "text": "ALEX",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 188,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 222,
+        "text": "GRAY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 320,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 354,
+        "text": "BLAIR",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 188,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 222,
+        "text": "HARPER",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 320,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 354,
+        "text": "CASEY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 188,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 222,
+        "text": "JORDAN",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 320,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 354,
+        "text": "DEVON",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 563,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 597,
+        "text": "KAI",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 695,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 729,
+        "text": "EMERY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 563,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 597,
+        "text": "LANE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 695,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 729,
+        "text": "FRANKIE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 563,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 597,
+        "text": "MICAH",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 695,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 729,
+        "text": "GRAY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 563,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 597,
+        "text": "NOAH",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 695,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 729,
+        "text": "HARPER",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 938,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 972,
+        "text": "OWEN",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 1070,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 1104,
+        "text": "JORDAN",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 938,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 972,
+        "text": "REESE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 1070,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 1104,
+        "text": "KAI",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 938,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 972,
+        "text": "SAGE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 1070,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 1104,
+        "text": "LANE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 938,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 972,
+        "text": "ALEX",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 1070,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 1104,
+        "text": "MICAH",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 1313,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 1347,
+        "text": "BLAIR",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 1445,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 1479,
+        "text": "NOAH",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 1313,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 1347,
+        "text": "CASEY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 1445,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 1479,
+        "text": "OWEN",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 1313,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 1347,
+        "text": "DEVON",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 1445,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 1479,
+        "text": "REESE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 1313,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 1347,
+        "text": "EMERY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 1445,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 1479,
+        "text": "SAGE",
+        "size": 32,
+        "fill": "#18212b"
+      }
+    ],
+    "expected": "None",
+    "prompt": "Exactly one of these gifts is from someone to themselves. Which numbered gift is it?",
+    "reworded": "One numbered tag lists the same person as giver and recipient. What is that tag's number?"
+  },
+  {
+    "id": "c",
+    "image": "gift-tags-c.png",
+    "tags": [
+      {
+        "number": 1,
+        "from": "HARPER",
+        "to": "MICAH"
+      },
+      {
+        "number": 2,
+        "from": "JORDAN",
+        "to": "NOAH"
+      },
+      {
+        "number": 3,
+        "from": "KAI",
+        "to": "OWEN"
+      },
+      {
+        "number": 4,
+        "from": "LANE",
+        "to": "REESE"
+      },
+      {
+        "number": 5,
+        "from": "MICAH",
+        "to": "SAGE"
+      },
+      {
+        "number": 6,
+        "from": "NOAH",
+        "to": "ALEX"
+      },
+      {
+        "number": 7,
+        "from": "OWEN",
+        "to": "BLAIR"
+      },
+      {
+        "number": 8,
+        "from": "REESE",
+        "to": "CASEY"
+      },
+      {
+        "number": 9,
+        "from": "SAGE",
+        "to": "DEVON"
+      },
+      {
+        "number": 10,
+        "from": "ALEX",
+        "to": "EMERY"
+      },
+      {
+        "number": 11,
+        "from": "BLAIR",
+        "to": "FRANKIE"
+      },
+      {
+        "number": 12,
+        "from": "CASEY",
+        "to": "GRAY"
+      },
+      {
+        "number": 13,
+        "from": "DEVON",
+        "to": "HARPER"
+      },
+      {
+        "number": 14,
+        "from": "EMERY",
+        "to": "JORDAN"
+      },
+      {
+        "number": 15,
+        "from": "FRANKIE",
+        "to": "KAI"
+      },
+      {
+        "number": 16,
+        "from": "GRAY",
+        "to": "LANE"
+      }
+    ],
+    "text_fields": [
+      {
+        "x": 55,
+        "y": 188,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 222,
+        "text": "HARPER",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 320,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 354,
+        "text": "MICAH",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 188,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 222,
+        "text": "JORDAN",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 320,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 354,
+        "text": "NOAH",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 188,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 222,
+        "text": "KAI",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 320,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 354,
+        "text": "OWEN",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 188,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 222,
+        "text": "LANE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 320,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 354,
+        "text": "REESE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 563,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 597,
+        "text": "MICAH",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 695,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 729,
+        "text": "SAGE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 563,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 597,
+        "text": "NOAH",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 695,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 729,
+        "text": "ALEX",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 563,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 597,
+        "text": "OWEN",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 695,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 729,
+        "text": "BLAIR",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 563,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 597,
+        "text": "REESE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 695,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 729,
+        "text": "CASEY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 938,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 972,
+        "text": "SAGE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 1070,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 1104,
+        "text": "DEVON",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 938,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 972,
+        "text": "ALEX",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 1070,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 1104,
+        "text": "EMERY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 938,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 972,
+        "text": "BLAIR",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 1070,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 1104,
+        "text": "FRANKIE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 938,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 972,
+        "text": "CASEY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 1070,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 1104,
+        "text": "GRAY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 1313,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 1347,
+        "text": "DEVON",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 1445,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 1479,
+        "text": "HARPER",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 1313,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 1347,
+        "text": "EMERY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 1445,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 1479,
+        "text": "JORDAN",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 1313,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 1347,
+        "text": "FRANKIE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 1445,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 1479,
+        "text": "KAI",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 1313,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 1347,
+        "text": "GRAY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 1445,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 1479,
+        "text": "LANE",
+        "size": 32,
+        "fill": "#18212b"
+      }
+    ],
+    "expected": "None",
+    "prompt": "Exactly one of these gifts is from someone to themselves. Which numbered gift is it?",
+    "reworded": "One numbered tag lists the same person as giver and recipient. What is that tag's number?"
+  },
+  {
+    "id": "d",
+    "image": "gift-tags-d.png",
+    "tags": [
+      {
+        "number": 1,
+        "from": "MICAH",
+        "to": "DEVON"
+      },
+      {
+        "number": 2,
+        "from": "NOAH",
+        "to": "EMERY"
+      },
+      {
+        "number": 3,
+        "from": "OWEN",
+        "to": "FRANKIE"
+      },
+      {
+        "number": 4,
+        "from": "REESE",
+        "to": "GRAY"
+      },
+      {
+        "number": 5,
+        "from": "SAGE",
+        "to": "HARPER"
+      },
+      {
+        "number": 6,
+        "from": "ALEX",
+        "to": "JORDAN"
+      },
+      {
+        "number": 7,
+        "from": "BLAIR",
+        "to": "KAI"
+      },
+      {
+        "number": 8,
+        "from": "CASEY",
+        "to": "LANE"
+      },
+      {
+        "number": 9,
+        "from": "DEVON",
+        "to": "MICAH"
+      },
+      {
+        "number": 10,
+        "from": "EMERY",
+        "to": "NOAH"
+      },
+      {
+        "number": 11,
+        "from": "FRANKIE",
+        "to": "OWEN"
+      },
+      {
+        "number": 12,
+        "from": "GRAY",
+        "to": "REESE"
+      },
+      {
+        "number": 13,
+        "from": "HARPER",
+        "to": "SAGE"
+      },
+      {
+        "number": 14,
+        "from": "JORDAN",
+        "to": "ALEX"
+      },
+      {
+        "number": 15,
+        "from": "KAI",
+        "to": "BLAIR"
+      },
+      {
+        "number": 16,
+        "from": "LANE",
+        "to": "CASEY"
+      }
+    ],
+    "text_fields": [
+      {
+        "x": 55,
+        "y": 188,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 222,
+        "text": "MICAH",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 320,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 354,
+        "text": "DEVON",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 188,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 222,
+        "text": "NOAH",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 320,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 354,
+        "text": "EMERY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 188,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 222,
+        "text": "OWEN",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 320,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 354,
+        "text": "FRANKIE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 188,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 222,
+        "text": "REESE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 320,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 354,
+        "text": "GRAY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 563,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 597,
+        "text": "SAGE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 695,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 729,
+        "text": "HARPER",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 563,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 597,
+        "text": "ALEX",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 695,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 729,
+        "text": "JORDAN",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 563,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 597,
+        "text": "BLAIR",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 695,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 729,
+        "text": "KAI",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 563,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 597,
+        "text": "CASEY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 695,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 729,
+        "text": "LANE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 938,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 972,
+        "text": "DEVON",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 1070,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 1104,
+        "text": "MICAH",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 938,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 972,
+        "text": "EMERY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 1070,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 1104,
+        "text": "NOAH",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 938,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 972,
+        "text": "FRANKIE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 1070,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 1104,
+        "text": "OWEN",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 938,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 972,
+        "text": "GRAY",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 1070,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 1104,
+        "text": "REESE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 1313,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 1347,
+        "text": "HARPER",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 55,
+        "y": 1445,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 55,
+        "y": 1479,
+        "text": "SAGE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 1313,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 1347,
+        "text": "JORDAN",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 450,
+        "y": 1445,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 450,
+        "y": 1479,
+        "text": "ALEX",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 1313,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 1347,
+        "text": "KAI",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 845,
+        "y": 1445,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 845,
+        "y": 1479,
+        "text": "BLAIR",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 1313,
+        "text": "FROM",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 1347,
+        "text": "LANE",
+        "size": 32,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1240,
+        "y": 1445,
+        "text": "TO",
+        "size": 22,
+        "fill": "#455468"
+      },
+      {
+        "x": 1240,
+        "y": 1479,
+        "text": "CASEY",
+        "size": 32,
+        "fill": "#18212b"
+      }
+    ],
+    "expected": "None",
+    "prompt": "Exactly one of these gifts is from someone to themselves. Which numbered gift is it?",
+    "reworded": "One numbered tag lists the same person as giver and recipient. What is that tag's number?"
+  }
+]

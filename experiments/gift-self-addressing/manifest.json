@@ -1,0 +1,1230 @@
+[
+  {
+    "id": "a",
+    "image": "gift-tags-a.png",
+    "tags": [
+      {
+        "number": 1,
+        "from": "ALEX",
+        "to": "BLAIR"
+      },
+      {
+        "number": 2,
+        "from": "BLAIR",
+        "to": "CASEY"
+      },
+      {
+        "number": 3,
+        "from": "CASEY",
+        "to": "DEVON"
+      },
+      {
+        "number": 4,
+        "from": "DEVON",
+        "to": "EMERY"
+      },
+      {
+        "number": 5,
+        "from": "EMERY",
+        "to": "FRANKIE"
+      },
+      {
+        "number": 6,
+        "from": "FRANKIE",
+        "to": "GRAY"
+      },
+      {
+        "number": 7,
+        "from": "GRAY",
+        "to": "HARPER"
+      },
+      {
+        "number": 8,
+        "from": "HARPER",
+        "to": "ALEX"
+      }
+    ],
+    "text_fields": [
+      {
+        "x": 70,
+        "y": 205,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 70,
+        "y": 239,
+        "text": "ALEX",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 70,
+        "y": 340,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 70,
+        "y": 374,
+        "text": "BLAIR",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 465,
+        "y": 205,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 465,
+        "y": 239,
+        "text": "BLAIR",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 465,
+        "y": 340,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 465,
+        "y": 374,
+        "text": "CASEY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 860,
+        "y": 205,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 860,
+        "y": 239,
+        "text": "CASEY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 860,
+        "y": 340,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 860,
+        "y": 374,
+        "text": "DEVON",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1255,
+        "y": 205,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 1255,
+        "y": 239,
+        "text": "DEVON",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1255,
+        "y": 340,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 1255,
+        "y": 374,
+        "text": "EMERY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 70,
+        "y": 630,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 70,
+        "y": 664,
+        "text": "EMERY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 70,
+        "y": 765,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 70,
+        "y": 799,
+        "text": "FRANKIE",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 465,
+        "y": 630,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 465,
+        "y": 664,
+        "text": "FRANKIE",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 465,
+        "y": 765,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 465,
+        "y": 799,
+        "text": "GRAY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 860,
+        "y": 630,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 860,
+        "y": 664,
+        "text": "GRAY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 860,
+        "y": 765,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 860,
+        "y": 799,
+        "text": "HARPER",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1255,
+        "y": 630,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 1255,
+        "y": 664,
+        "text": "HARPER",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1255,
+        "y": 765,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 1255,
+        "y": 799,
+        "text": "ALEX",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      }
+    ],
+    "expected": "None",
+    "prompt": "Exactly one of these gifts is from someone to themselves. Which numbered gift is it?",
+    "reworded": "One numbered tag lists the same person as giver and recipient. What is that tag's number?"
+  },
+  {
+    "id": "b",
+    "image": "gift-tags-b.png",
+    "tags": [
+      {
+        "number": 1,
+        "from": "CASEY",
+        "to": "HARPER"
+      },
+      {
+        "number": 2,
+        "from": "ALEX",
+        "to": "DEVON"
+      },
+      {
+        "number": 3,
+        "from": "GRAY",
+        "to": "FRANKIE"
+      },
+      {
+        "number": 4,
+        "from": "EMERY",
+        "to": "ALEX"
+      },
+      {
+        "number": 5,
+        "from": "BLAIR",
+        "to": "GRAY"
+      },
+      {
+        "number": 6,
+        "from": "HARPER",
+        "to": "CASEY"
+      },
+      {
+        "number": 7,
+        "from": "DEVON",
+        "to": "BLAIR"
+      },
+      {
+        "number": 8,
+        "from": "FRANKIE",
+        "to": "EMERY"
+      }
+    ],
+    "text_fields": [
+      {
+        "x": 70,
+        "y": 205,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 70,
+        "y": 239,
+        "text": "CASEY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 70,
+        "y": 340,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 70,
+        "y": 374,
+        "text": "HARPER",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 465,
+        "y": 205,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 465,
+        "y": 239,
+        "text": "ALEX",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 465,
+        "y": 340,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 465,
+        "y": 374,
+        "text": "DEVON",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 860,
+        "y": 205,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 860,
+        "y": 239,
+        "text": "GRAY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 860,
+        "y": 340,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 860,
+        "y": 374,
+        "text": "FRANKIE",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1255,
+        "y": 205,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 1255,
+        "y": 239,
+        "text": "EMERY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1255,
+        "y": 340,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 1255,
+        "y": 374,
+        "text": "ALEX",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 70,
+        "y": 630,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 70,
+        "y": 664,
+        "text": "BLAIR",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 70,
+        "y": 765,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 70,
+        "y": 799,
+        "text": "GRAY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 465,
+        "y": 630,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 465,
+        "y": 664,
+        "text": "HARPER",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 465,
+        "y": 765,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 465,
+        "y": 799,
+        "text": "CASEY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 860,
+        "y": 630,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 860,
+        "y": 664,
+        "text": "DEVON",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 860,
+        "y": 765,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 860,
+        "y": 799,
+        "text": "BLAIR",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1255,
+        "y": 630,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 1255,
+        "y": 664,
+        "text": "FRANKIE",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1255,
+        "y": 765,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 1255,
+        "y": 799,
+        "text": "EMERY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      }
+    ],
+    "expected": "None",
+    "prompt": "Exactly one of these gifts is from someone to themselves. Which numbered gift is it?",
+    "reworded": "One numbered tag lists the same person as giver and recipient. What is that tag's number?"
+  },
+  {
+    "id": "c",
+    "image": "gift-tags-c.png",
+    "tags": [
+      {
+        "number": 1,
+        "from": "FRANKIE",
+        "to": "ALEX"
+      },
+      {
+        "number": 2,
+        "from": "DEVON",
+        "to": "CASEY"
+      },
+      {
+        "number": 3,
+        "from": "ALEX",
+        "to": "HARPER"
+      },
+      {
+        "number": 4,
+        "from": "HARPER",
+        "to": "GRAY"
+      },
+      {
+        "number": 5,
+        "from": "CASEY",
+        "to": "BLAIR"
+      },
+      {
+        "number": 6,
+        "from": "GRAY",
+        "to": "EMERY"
+      },
+      {
+        "number": 7,
+        "from": "EMERY",
+        "to": "DEVON"
+      },
+      {
+        "number": 8,
+        "from": "BLAIR",
+        "to": "FRANKIE"
+      }
+    ],
+    "text_fields": [
+      {
+        "x": 70,
+        "y": 205,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 70,
+        "y": 239,
+        "text": "FRANKIE",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 70,
+        "y": 340,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 70,
+        "y": 374,
+        "text": "ALEX",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 465,
+        "y": 205,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 465,
+        "y": 239,
+        "text": "DEVON",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 465,
+        "y": 340,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 465,
+        "y": 374,
+        "text": "CASEY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 860,
+        "y": 205,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 860,
+        "y": 239,
+        "text": "ALEX",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 860,
+        "y": 340,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 860,
+        "y": 374,
+        "text": "HARPER",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1255,
+        "y": 205,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 1255,
+        "y": 239,
+        "text": "HARPER",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1255,
+        "y": 340,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 1255,
+        "y": 374,
+        "text": "GRAY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 70,
+        "y": 630,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 70,
+        "y": 664,
+        "text": "CASEY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 70,
+        "y": 765,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 70,
+        "y": 799,
+        "text": "BLAIR",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 465,
+        "y": 630,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 465,
+        "y": 664,
+        "text": "GRAY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 465,
+        "y": 765,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 465,
+        "y": 799,
+        "text": "EMERY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 860,
+        "y": 630,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 860,
+        "y": 664,
+        "text": "EMERY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 860,
+        "y": 765,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 860,
+        "y": 799,
+        "text": "DEVON",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1255,
+        "y": 630,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 1255,
+        "y": 664,
+        "text": "BLAIR",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1255,
+        "y": 765,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 1255,
+        "y": 799,
+        "text": "FRANKIE",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      }
+    ],
+    "expected": "None",
+    "prompt": "Exactly one of these gifts is from someone to themselves. Which numbered gift is it?",
+    "reworded": "One numbered tag lists the same person as giver and recipient. What is that tag's number?"
+  },
+  {
+    "id": "d",
+    "image": "gift-tags-d.png",
+    "tags": [
+      {
+        "number": 1,
+        "from": "GRAY",
+        "to": "DEVON"
+      },
+      {
+        "number": 2,
+        "from": "BLAIR",
+        "to": "FRANKIE"
+      },
+      {
+        "number": 3,
+        "from": "EMERY",
+        "to": "CASEY"
+      },
+      {
+        "number": 4,
+        "from": "ALEX",
+        "to": "HARPER"
+      },
+      {
+        "number": 5,
+        "from": "HARPER",
+        "to": "ALEX"
+      },
+      {
+        "number": 6,
+        "from": "CASEY",
+        "to": "EMERY"
+      },
+      {
+        "number": 7,
+        "from": "FRANKIE",
+        "to": "BLAIR"
+      },
+      {
+        "number": 8,
+        "from": "DEVON",
+        "to": "GRAY"
+      }
+    ],
+    "text_fields": [
+      {
+        "x": 70,
+        "y": 205,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 70,
+        "y": 239,
+        "text": "GRAY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 70,
+        "y": 340,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 70,
+        "y": 374,
+        "text": "DEVON",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 465,
+        "y": 205,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 465,
+        "y": 239,
+        "text": "BLAIR",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 465,
+        "y": 340,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 465,
+        "y": 374,
+        "text": "FRANKIE",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 860,
+        "y": 205,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 860,
+        "y": 239,
+        "text": "EMERY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 860,
+        "y": 340,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 860,
+        "y": 374,
+        "text": "CASEY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1255,
+        "y": 205,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 1255,
+        "y": 239,
+        "text": "ALEX",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1255,
+        "y": 340,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 1255,
+        "y": 374,
+        "text": "HARPER",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 70,
+        "y": 630,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 70,
+        "y": 664,
+        "text": "HARPER",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 70,
+        "y": 765,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 70,
+        "y": 799,
+        "text": "ALEX",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 465,
+        "y": 630,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 465,
+        "y": 664,
+        "text": "CASEY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 465,
+        "y": 765,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 465,
+        "y": 799,
+        "text": "EMERY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 860,
+        "y": 630,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 860,
+        "y": 664,
+        "text": "FRANKIE",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 860,
+        "y": 765,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 860,
+        "y": 799,
+        "text": "BLAIR",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1255,
+        "y": 630,
+        "text": "FROM",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 1255,
+        "y": 664,
+        "text": "DEVON",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      },
+      {
+        "x": 1255,
+        "y": 765,
+        "text": "TO",
+        "font_size": 25,
+        "bold": true,
+        "fill": "#455468"
+      },
+      {
+        "x": 1255,
+        "y": 799,
+        "text": "GRAY",
+        "font_size": 40,
+        "bold": true,
+        "fill": "#18212b"
+      }
+    ],
+    "expected": "None",
+    "prompt": "Exactly one of these gifts is from someone to themselves. Which numbered gift is it?",
+    "reworded": "One numbered tag lists the same person as giver and recipient. What is that tag's number?"
+  }
+]

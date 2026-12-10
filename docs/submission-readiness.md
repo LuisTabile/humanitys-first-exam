@@ -29,6 +29,10 @@ These are single sandbox runs per model and candidate. They are useful screening
 
 The clock candidate is not recommended for submission because all three sandbox models answered it correctly in this screen. The other two candidates also remain unsuitable based on the current evidence.
 
+## New gift-tag candidate
+
+The new [`gift-tag pilot`](../experiments/gift-self-addressing/README.md) asks whether a numbered gift is from a person to themself. Gemini 3.5 Flash-Lite guessed a number on selected layouts when the prompt asserted that exactly one existed, but returned `None` under clear paraphrases; the denser sixteen-tag variant was also answered correctly in all eight completed trials. These observations are small-model screening only, show wording sensitivity, and do not qualify the task for scoring. Human validation is absent, and the public HFE already contains a related negative-fact-verification task family. Do not submit this candidate.
+
 ## Kaggle scoring result
 
 The clock-alignment item, `each-clock-face-has-one-red.zip`, was subsequently submitted using **Submit to score**. Kaggle marked the run `Success` and `Complete`, with **0 of 3 models failed**. The evaluation history contains four attempts:
