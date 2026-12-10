@@ -1,0 +1,294 @@
+﻿[
+    {
+        "id":  "a",
+        "reworded":  "Count the clocks where the red dot is in the direction of the longer hand. Give only the number.",
+        "prompt":  "How many clocks have the long hand pointing directly at the red dot? Answer with a number only.",
+        "image":  "clocks-a.png",
+        "expected":  3,
+        "clocks":  [
+                       {
+                           "dot":  3,
+                           "y":  185,
+                           "hour":  0,
+                           "matches":  true,
+                           "x":  180,
+                           "minute":  3
+                       },
+                       {
+                           "dot":  3,
+                           "y":  185,
+                           "hour":  4,
+                           "matches":  false,
+                           "x":  540,
+                           "minute":  7
+                       },
+                       {
+                           "dot":  7,
+                           "y":  185,
+                           "hour":  7,
+                           "matches":  false,
+                           "x":  900,
+                           "minute":  3
+                       },
+                       {
+                           "dot":  10,
+                           "y":  185,
+                           "hour":  7,
+                           "matches":  false,
+                           "x":  1260,
+                           "minute":  6
+                       },
+                       {
+                           "dot":  5,
+                           "y":  555,
+                           "hour":  2,
+                           "matches":  true,
+                           "x":  180,
+                           "minute":  5
+                       },
+                       {
+                           "dot":  7,
+                           "y":  555,
+                           "hour":  10,
+                           "matches":  false,
+                           "x":  540,
+                           "minute":  4
+                       },
+                       {
+                           "dot":  4,
+                           "y":  555,
+                           "hour":  11,
+                           "matches":  false,
+                           "x":  900,
+                           "minute":  8
+                       },
+                       {
+                           "dot":  2,
+                           "y":  555,
+                           "hour":  10,
+                           "matches":  true,
+                           "x":  1260,
+                           "minute":  2
+                       }
+                   ]
+    },
+    {
+        "id":  "b",
+        "reworded":  "Count the clocks where the red dot is in the direction of the longer hand. Give only the number.",
+        "prompt":  "How many clocks have the long hand pointing directly at the red dot? Answer with a number only.",
+        "image":  "clocks-b.png",
+        "expected":  4,
+        "clocks":  [
+                       {
+                           "dot":  11,
+                           "y":  185,
+                           "hour":  9,
+                           "matches":  false,
+                           "x":  180,
+                           "minute":  3
+                       },
+                       {
+                           "dot":  0,
+                           "y":  185,
+                           "hour":  11,
+                           "matches":  false,
+                           "x":  540,
+                           "minute":  7
+                       },
+                       {
+                           "dot":  9,
+                           "y":  185,
+                           "hour":  0,
+                           "matches":  false,
+                           "x":  900,
+                           "minute":  7
+                       },
+                       {
+                           "dot":  9,
+                           "y":  185,
+                           "hour":  3,
+                           "matches":  true,
+                           "x":  1260,
+                           "minute":  9
+                       },
+                       {
+                           "dot":  11,
+                           "y":  555,
+                           "hour":  2,
+                           "matches":  true,
+                           "x":  180,
+                           "minute":  11
+                       },
+                       {
+                           "dot":  9,
+                           "y":  555,
+                           "hour":  0,
+                           "matches":  true,
+                           "x":  540,
+                           "minute":  9
+                       },
+                       {
+                           "dot":  6,
+                           "y":  555,
+                           "hour":  4,
+                           "matches":  true,
+                           "x":  900,
+                           "minute":  6
+                       },
+                       {
+                           "dot":  4,
+                           "y":  555,
+                           "hour":  6,
+                           "matches":  false,
+                           "x":  1260,
+                           "minute":  10
+                       }
+                   ]
+    },
+    {
+        "id":  "c",
+        "reworded":  "Count the clocks where the red dot is in the direction of the longer hand. Give only the number.",
+        "prompt":  "How many clocks have the long hand pointing directly at the red dot? Answer with a number only.",
+        "image":  "clocks-c.png",
+        "expected":  5,
+        "clocks":  [
+                       {
+                           "dot":  10,
+                           "y":  185,
+                           "hour":  9,
+                           "matches":  false,
+                           "x":  180,
+                           "minute":  4
+                       },
+                       {
+                           "dot":  3,
+                           "y":  185,
+                           "hour":  8,
+                           "matches":  true,
+                           "x":  540,
+                           "minute":  3
+                       },
+                       {
+                           "dot":  10,
+                           "y":  185,
+                           "hour":  1,
+                           "matches":  true,
+                           "x":  900,
+                           "minute":  10
+                       },
+                       {
+                           "dot":  7,
+                           "y":  185,
+                           "hour":  11,
+                           "matches":  false,
+                           "x":  1260,
+                           "minute":  10
+                       },
+                       {
+                           "dot":  5,
+                           "y":  555,
+                           "hour":  7,
+                           "matches":  false,
+                           "x":  180,
+                           "minute":  1
+                       },
+                       {
+                           "dot":  4,
+                           "y":  555,
+                           "hour":  7,
+                           "matches":  true,
+                           "x":  540,
+                           "minute":  4
+                       },
+                       {
+                           "dot":  1,
+                           "y":  555,
+                           "hour":  11,
+                           "matches":  true,
+                           "x":  900,
+                           "minute":  1
+                       },
+                       {
+                           "dot":  8,
+                           "y":  555,
+                           "hour":  3,
+                           "matches":  true,
+                           "x":  1260,
+                           "minute":  8
+                       }
+                   ]
+    },
+    {
+        "id":  "d",
+        "reworded":  "Count the clocks where the red dot is in the direction of the longer hand. Give only the number.",
+        "prompt":  "How many clocks have the long hand pointing directly at the red dot? Answer with a number only.",
+        "image":  "clocks-d.png",
+        "expected":  2,
+        "clocks":  [
+                       {
+                           "dot":  11,
+                           "y":  185,
+                           "hour":  5,
+                           "matches":  false,
+                           "x":  180,
+                           "minute":  4
+                       },
+                       {
+                           "dot":  8,
+                           "y":  185,
+                           "hour":  10,
+                           "matches":  false,
+                           "x":  540,
+                           "minute":  6
+                       },
+                       {
+                           "dot":  1,
+                           "y":  185,
+                           "hour":  3,
+                           "matches":  false,
+                           "x":  900,
+                           "minute":  6
+                       },
+                       {
+                           "dot":  4,
+                           "y":  185,
+                           "hour":  9,
+                           "matches":  false,
+                           "x":  1260,
+                           "minute":  1
+                       },
+                       {
+                           "dot":  9,
+                           "y":  555,
+                           "hour":  3,
+                           "matches":  true,
+                           "x":  180,
+                           "minute":  9
+                       },
+                       {
+                           "dot":  0,
+                           "y":  555,
+                           "hour":  10,
+                           "matches":  true,
+                           "x":  540,
+                           "minute":  0
+                       },
+                       {
+                           "dot":  0,
+                           "y":  555,
+                           "hour":  10,
+                           "matches":  false,
+                           "x":  900,
+                           "minute":  7
+                       },
+                       {
+                           "dot":  6,
+                           "y":  555,
+                           "hour":  1,
+                           "matches":  false,
+                           "x":  1260,
+                           "minute":  0
+                       }
+                   ]
+    }
+]
