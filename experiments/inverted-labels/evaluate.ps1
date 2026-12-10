@@ -1,4 +1,4 @@
-param([int]$Runs = 1, [switch]$Reworded, [string]$Candidate = 'all', [ValidateSet('gemini-3.5-flash-lite','gemini-3.6-flash','gemini-3.8-flash')][string]$Model = 'gemini-3.5-flash-lite', [ValidateSet('default','low')][string]$Thinking = 'default')
+param([int]$Runs = 1, [switch]$Reworded, [string]$Candidate = 'all', [ValidateSet('gemini-3.5-flash-lite','gemini-3.6-flash','gemini-3.8-flash')][string]$Model = 'gemini-3.5-flash-lite', [ValidateSet('default','low')][string]$Thinking = 'default', [string]$PromptOverride = '')
 $ErrorActionPreference='Stop'
 $key=[Environment]::GetEnvironmentVariable('GEMINI_API_KEY','User')
 if (-not $key) { $key=$env:GEMINI_API_KEY }
@@ -10,7 +10,7 @@ for ($trial=1; $trial -le $Runs; $trial++) {
     foreach($scene in $scenes) {
         if ($Candidate -ne 'all' -and $scene.id -ne $Candidate) { continue }
         Start-Sleep -Seconds 5
-        $prompt = if ($Reworded) { $scene.reworded } else { $scene.prompt }
+        $prompt = if ($PromptOverride) { $PromptOverride } elseif ($Reworded) { $scene.reworded } else { $scene.prompt }
         $img=[Convert]::ToBase64String([IO.File]::ReadAllBytes((Join-Path $PSScriptRoot $scene.image)))
         $config=@{temperature=1.0}
         if ($Thinking -eq 'low') { $config.thinkingConfig=@{thinkingLevel='LOW'} }
