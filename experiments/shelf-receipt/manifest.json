@@ -1,0 +1,582 @@
+[
+  {
+    "id": "a",
+    "image": "comparison-a.png",
+    "shelf": {
+      "TEA": "2.40",
+      "RICE": "3.75",
+      "SOAP": "1.60",
+      "MILK": "4.20",
+      "JAM": "2.85",
+      "OATS": "3.30"
+    },
+    "receipt": {
+      "MILK": "4.20",
+      "SOAP": "1.90",
+      "OATS": "3.30",
+      "TEA": "2.40",
+      "JAM": "2.85",
+      "RICE": "3.75"
+    },
+    "text_fields": [
+      [
+        85,
+        145,
+        "TEA"
+      ],
+      [
+        85,
+        215,
+        "$2.40"
+      ],
+      [
+        470,
+        145,
+        "RICE"
+      ],
+      [
+        470,
+        215,
+        "$3.75"
+      ],
+      [
+        85,
+        370,
+        "SOAP"
+      ],
+      [
+        85,
+        440,
+        "$1.60"
+      ],
+      [
+        470,
+        370,
+        "MILK"
+      ],
+      [
+        470,
+        440,
+        "$4.20"
+      ],
+      [
+        85,
+        595,
+        "JAM"
+      ],
+      [
+        85,
+        665,
+        "$2.85"
+      ],
+      [
+        470,
+        595,
+        "OATS"
+      ],
+      [
+        470,
+        665,
+        "$3.30"
+      ],
+      [
+        1010,
+        150,
+        "MILK"
+      ],
+      [
+        1265,
+        150,
+        "$4.20"
+      ],
+      [
+        1010,
+        245,
+        "SOAP"
+      ],
+      [
+        1265,
+        245,
+        "$1.90"
+      ],
+      [
+        1010,
+        340,
+        "OATS"
+      ],
+      [
+        1265,
+        340,
+        "$3.30"
+      ],
+      [
+        1010,
+        435,
+        "TEA"
+      ],
+      [
+        1265,
+        435,
+        "$2.40"
+      ],
+      [
+        1010,
+        530,
+        "JAM"
+      ],
+      [
+        1265,
+        530,
+        "$2.85"
+      ],
+      [
+        1010,
+        625,
+        "RICE"
+      ],
+      [
+        1265,
+        625,
+        "$3.75"
+      ]
+    ],
+    "expected": "SOAP",
+    "prompt": "Which item has a different price on the receipt than on its shelf label? Answer with the item name only.",
+    "reworded": "One item's receipt price does not match its shelf label. What is the item's name? Give only the name."
+  },
+  {
+    "id": "b",
+    "image": "comparison-b.png",
+    "shelf": {
+      "TEA": "2.40",
+      "RICE": "3.75",
+      "SOAP": "1.60",
+      "MILK": "4.20",
+      "JAM": "2.85",
+      "OATS": "3.30"
+    },
+    "receipt": {
+      "OATS": "3.30",
+      "RICE": "3.75",
+      "JAM": "2.35",
+      "MILK": "4.20",
+      "TEA": "2.40",
+      "SOAP": "1.60"
+    },
+    "text_fields": [
+      [
+        85,
+        145,
+        "TEA"
+      ],
+      [
+        85,
+        215,
+        "$2.40"
+      ],
+      [
+        470,
+        145,
+        "RICE"
+      ],
+      [
+        470,
+        215,
+        "$3.75"
+      ],
+      [
+        85,
+        370,
+        "SOAP"
+      ],
+      [
+        85,
+        440,
+        "$1.60"
+      ],
+      [
+        470,
+        370,
+        "MILK"
+      ],
+      [
+        470,
+        440,
+        "$4.20"
+      ],
+      [
+        85,
+        595,
+        "JAM"
+      ],
+      [
+        85,
+        665,
+        "$2.85"
+      ],
+      [
+        470,
+        595,
+        "OATS"
+      ],
+      [
+        470,
+        665,
+        "$3.30"
+      ],
+      [
+        1010,
+        150,
+        "OATS"
+      ],
+      [
+        1265,
+        150,
+        "$3.30"
+      ],
+      [
+        1010,
+        245,
+        "RICE"
+      ],
+      [
+        1265,
+        245,
+        "$3.75"
+      ],
+      [
+        1010,
+        340,
+        "JAM"
+      ],
+      [
+        1265,
+        340,
+        "$2.35"
+      ],
+      [
+        1010,
+        435,
+        "MILK"
+      ],
+      [
+        1265,
+        435,
+        "$4.20"
+      ],
+      [
+        1010,
+        530,
+        "TEA"
+      ],
+      [
+        1265,
+        530,
+        "$2.40"
+      ],
+      [
+        1010,
+        625,
+        "SOAP"
+      ],
+      [
+        1265,
+        625,
+        "$1.60"
+      ]
+    ],
+    "expected": "JAM",
+    "prompt": "Which item has a different price on the receipt than on its shelf label? Answer with the item name only.",
+    "reworded": "One item's receipt price does not match its shelf label. What is the item's name? Give only the name."
+  },
+  {
+    "id": "c",
+    "image": "comparison-c.png",
+    "shelf": {
+      "TEA": "2.40",
+      "RICE": "3.75",
+      "SOAP": "1.60",
+      "MILK": "4.20",
+      "JAM": "2.85",
+      "OATS": "3.30"
+    },
+    "receipt": {
+      "SOAP": "1.60",
+      "JAM": "2.85",
+      "RICE": "3.75",
+      "TEA": "2.70",
+      "OATS": "3.30",
+      "MILK": "4.20"
+    },
+    "text_fields": [
+      [
+        85,
+        145,
+        "TEA"
+      ],
+      [
+        85,
+        215,
+        "$2.40"
+      ],
+      [
+        470,
+        145,
+        "RICE"
+      ],
+      [
+        470,
+        215,
+        "$3.75"
+      ],
+      [
+        85,
+        370,
+        "SOAP"
+      ],
+      [
+        85,
+        440,
+        "$1.60"
+      ],
+      [
+        470,
+        370,
+        "MILK"
+      ],
+      [
+        470,
+        440,
+        "$4.20"
+      ],
+      [
+        85,
+        595,
+        "JAM"
+      ],
+      [
+        85,
+        665,
+        "$2.85"
+      ],
+      [
+        470,
+        595,
+        "OATS"
+      ],
+      [
+        470,
+        665,
+        "$3.30"
+      ],
+      [
+        1010,
+        150,
+        "SOAP"
+      ],
+      [
+        1265,
+        150,
+        "$1.60"
+      ],
+      [
+        1010,
+        245,
+        "JAM"
+      ],
+      [
+        1265,
+        245,
+        "$2.85"
+      ],
+      [
+        1010,
+        340,
+        "RICE"
+      ],
+      [
+        1265,
+        340,
+        "$3.75"
+      ],
+      [
+        1010,
+        435,
+        "TEA"
+      ],
+      [
+        1265,
+        435,
+        "$2.70"
+      ],
+      [
+        1010,
+        530,
+        "OATS"
+      ],
+      [
+        1265,
+        530,
+        "$3.30"
+      ],
+      [
+        1010,
+        625,
+        "MILK"
+      ],
+      [
+        1265,
+        625,
+        "$4.20"
+      ]
+    ],
+    "expected": "TEA",
+    "prompt": "Which item has a different price on the receipt than on its shelf label? Answer with the item name only.",
+    "reworded": "One item's receipt price does not match its shelf label. What is the item's name? Give only the name."
+  },
+  {
+    "id": "d",
+    "image": "comparison-d.png",
+    "shelf": {
+      "TEA": "2.40",
+      "RICE": "3.75",
+      "SOAP": "1.60",
+      "MILK": "4.20",
+      "JAM": "2.85",
+      "OATS": "3.30"
+    },
+    "receipt": {
+      "RICE": "3.75",
+      "TEA": "2.40",
+      "MILK": "4.80",
+      "OATS": "3.30",
+      "SOAP": "1.60",
+      "JAM": "2.85"
+    },
+    "text_fields": [
+      [
+        85,
+        145,
+        "TEA"
+      ],
+      [
+        85,
+        215,
+        "$2.40"
+      ],
+      [
+        470,
+        145,
+        "RICE"
+      ],
+      [
+        470,
+        215,
+        "$3.75"
+      ],
+      [
+        85,
+        370,
+        "SOAP"
+      ],
+      [
+        85,
+        440,
+        "$1.60"
+      ],
+      [
+        470,
+        370,
+        "MILK"
+      ],
+      [
+        470,
+        440,
+        "$4.20"
+      ],
+      [
+        85,
+        595,
+        "JAM"
+      ],
+      [
+        85,
+        665,
+        "$2.85"
+      ],
+      [
+        470,
+        595,
+        "OATS"
+      ],
+      [
+        470,
+        665,
+        "$3.30"
+      ],
+      [
+        1010,
+        150,
+        "RICE"
+      ],
+      [
+        1265,
+        150,
+        "$3.75"
+      ],
+      [
+        1010,
+        245,
+        "TEA"
+      ],
+      [
+        1265,
+        245,
+        "$2.40"
+      ],
+      [
+        1010,
+        340,
+        "MILK"
+      ],
+      [
+        1265,
+        340,
+        "$4.80"
+      ],
+      [
+        1010,
+        435,
+        "OATS"
+      ],
+      [
+        1265,
+        435,
+        "$3.30"
+      ],
+      [
+        1010,
+        530,
+        "SOAP"
+      ],
+      [
+        1265,
+        530,
+        "$1.60"
+      ],
+      [
+        1010,
+        625,
+        "JAM"
+      ],
+      [
+        1265,
+        625,
+        "$2.85"
+      ]
+    ],
+    "expected": "MILK",
+    "prompt": "Which item has a different price on the receipt than on its shelf label? Answer with the item name only.",
+    "reworded": "One item's receipt price does not match its shelf label. What is the item's name? Give only the name."
+  }
+]
