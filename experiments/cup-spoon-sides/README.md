@@ -23,9 +23,17 @@ Requests were independent, stateless, single-turn, at temperature 1.0, with one 
 
 For B the original responses were all `4`, while alternate responses were all `3`; the reference answer is `5`. For D the original final answers were `1, 2, 2, 3, 2, 1` in request order, and all six alternate answers were `3`; the reference answer is `2`. The selection of these layouts and the subsequent repeated trials followed initial screening, so the data are not a blinded or representative reliability estimate.
 
+Two additional layout B phrasings were screened three times each on Gemini 3.5 Flash-Lite. “How many cups have the spoon and handle on the same side? Answer with a number only.” produced `4, 4, 4` (3/3 errors). “For how many cups is the spoon on the same side as the handle? Answer with a number only.” produced `5, 4, 2` (2/3 errors). These small exploratory samples show errors beyond the first two wordings, but do not estimate representative reliability.
+
 Gemini 3.8 Flash with low thinking answered B correctly in all six alternate-prompt trials (0/6 errors). The original prompt and other layouts were not tested on that model. Low thinking differs from the HFE leaderboard's high-effort configuration, and the results do not show a stronger-model failure on this input.
 
 An attempt to screen D with Gemini 3.6 Flash using the alternate wording failed technically: the API returned HTTP 503, followed by HTTP 429 on one retry. Neither is a model-answer error. Do not infer accuracy on this model from those attempts.
+
+A later attempt on D with Gemini 3.8 Flash at low thinking also returned HTTP 503 and then HTTP 429 on one retry, with no completed response. These operational failures do not change its B results or establish D accuracy.
+
+## Human study preparation
+
+A blind participant page and a separate facilitator protocol for layout B's alternate wording are prepared in `human-study/`. The verifier checks that the participant image is byte-identical to B and that the displayed prompt matches the evaluated prompt. The response sheet is empty; no human trials have been conducted. This optional study is distinct from the previously prepared envelope study.
 
 ## Originality review
 

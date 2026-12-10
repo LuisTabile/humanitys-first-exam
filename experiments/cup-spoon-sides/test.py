@@ -30,5 +30,11 @@ def verify(scene: dict) -> None:
 
 
 if __name__ == "__main__":
-    for item in json.loads((ROOT / "manifest.json").read_text(encoding="utf-8")):
+    scenes = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+    for item in scenes:
         verify(item)
+    scene_b = next(item for item in scenes if item["id"] == "b")
+    participant = ROOT / "human-study" / "participant"
+    assert (participant / "settings.png").read_bytes() == (ROOT / scene_b["image"]).read_bytes()
+    assert scene_b["reworded"] in (participant / "task.html").read_text(encoding="utf-8")
+    print("PASS participant package: layout B and alternate prompt")
