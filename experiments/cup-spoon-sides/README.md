@@ -25,6 +25,8 @@ For B the original responses were all `4`, while alternate responses were all `3
 
 Two additional layout B phrasings were screened three times each on Gemini 3.5 Flash-Lite. “How many cups have the spoon and handle on the same side? Answer with a number only.” produced `4, 4, 4` (3/3 errors). “For how many cups is the spoon on the same side as the handle? Answer with a number only.” produced `5, 4, 2` (2/3 errors). These small exploratory samples show errors beyond the first two wordings, but do not estimate representative reliability.
 
+Eight fixed-seed layouts were later screened once per wording; four were wrong on both. A subsequent repeat of one selected layout produced 3/6 and 6/6 errors on the two wordings with Gemini 3.5 Flash-Lite, while one Gemini 3.8 Flash low-thinking response was correct. See [`heldout-layouts/`](heldout-layouts/README.md) for all outputs and the post-discovery sampling limitations.
+
 Gemini 3.8 Flash with low thinking answered B correctly in all six alternate-prompt trials (0/6 errors). The original prompt and other layouts were not tested on that model. Low thinking differs from the HFE leaderboard's high-effort configuration, and the results do not show a stronger-model failure on this input.
 
 An attempt to screen D with Gemini 3.6 Flash using the alternate wording failed technically: the API returned HTTP 503, followed by HTTP 429 on one retry. Neither is a model-answer error. Do not infer accuracy on this model from those attempts.

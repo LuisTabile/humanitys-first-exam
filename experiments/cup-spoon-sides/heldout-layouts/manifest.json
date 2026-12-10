@@ -1,0 +1,138 @@
+[
+  {
+    "id": "e",
+    "image": "settings-e.png",
+    "pairs": [
+      "LR",
+      "RL",
+      "LR",
+      "LR",
+      "LL",
+      "LR",
+      "RR",
+      "RL"
+    ],
+    "expected": 2,
+    "prompt": "In how many place settings is the spoon on the same side of the cup as its handle? Answer with a number only.",
+    "reworded": "Count the cups whose spoon is on the same side as the cup handle. Give only the number."
+  },
+  {
+    "id": "f",
+    "image": "settings-f.png",
+    "pairs": [
+      "LL",
+      "RL",
+      "RL",
+      "LR",
+      "RL",
+      "LL",
+      "LL",
+      "RL"
+    ],
+    "expected": 3,
+    "prompt": "In how many place settings is the spoon on the same side of the cup as its handle? Answer with a number only.",
+    "reworded": "Count the cups whose spoon is on the same side as the cup handle. Give only the number."
+  },
+  {
+    "id": "g",
+    "image": "settings-g.png",
+    "pairs": [
+      "LR",
+      "LR",
+      "RR",
+      "LR",
+      "LL",
+      "RR",
+      "LL",
+      "LR"
+    ],
+    "expected": 4,
+    "prompt": "In how many place settings is the spoon on the same side of the cup as its handle? Answer with a number only.",
+    "reworded": "Count the cups whose spoon is on the same side as the cup handle. Give only the number."
+  },
+  {
+    "id": "h",
+    "image": "settings-h.png",
+    "pairs": [
+      "LL",
+      "LL",
+      "LR",
+      "LR",
+      "RR",
+      "RR",
+      "LR",
+      "RR"
+    ],
+    "expected": 5,
+    "prompt": "In how many place settings is the spoon on the same side of the cup as its handle? Answer with a number only.",
+    "reworded": "Count the cups whose spoon is on the same side as the cup handle. Give only the number."
+  },
+  {
+    "id": "i",
+    "image": "settings-i.png",
+    "pairs": [
+      "RR",
+      "LL",
+      "RR",
+      "RR",
+      "RL",
+      "RR",
+      "LL",
+      "LR"
+    ],
+    "expected": 6,
+    "prompt": "In how many place settings is the spoon on the same side of the cup as its handle? Answer with a number only.",
+    "reworded": "Count the cups whose spoon is on the same side as the cup handle. Give only the number."
+  },
+  {
+    "id": "j",
+    "image": "settings-j.png",
+    "pairs": [
+      "LR",
+      "LL",
+      "LL",
+      "RR",
+      "LR",
+      "RL",
+      "RL",
+      "RL"
+    ],
+    "expected": 3,
+    "prompt": "In how many place settings is the spoon on the same side of the cup as its handle? Answer with a number only.",
+    "reworded": "Count the cups whose spoon is on the same side as the cup handle. Give only the number."
+  },
+  {
+    "id": "k",
+    "image": "settings-k.png",
+    "pairs": [
+      "RR",
+      "LL",
+      "LR",
+      "RL",
+      "LR",
+      "RR",
+      "LR",
+      "RR"
+    ],
+    "expected": 4,
+    "prompt": "In how many place settings is the spoon on the same side of the cup as its handle? Answer with a number only.",
+    "reworded": "Count the cups whose spoon is on the same side as the cup handle. Give only the number."
+  },
+  {
+    "id": "l",
+    "image": "settings-l.png",
+    "pairs": [
+      "RL",
+      "RR",
+      "RR",
+      "RR",
+      "LR",
+      "RR",
+      "LL",
+      "RL"
+    ],
+    "expected": 5,
+    "prompt": "In how many place settings is the spoon on the same side of the cup as its handle? Answer with a number only.",
+    "reworded": "Count the cups whose spoon is on the same side as the cup handle. Give only the number."
+  }
+]
