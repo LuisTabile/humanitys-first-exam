@@ -1,0 +1,1650 @@
+[
+  {
+    "id": "a",
+    "image": "weave-a.png",
+    "rows": [
+      "RBRRBRBR",
+      "BRRBBRBR",
+      "RRBRBRBB",
+      "BRBRRBRB",
+      "RBBRBRRB",
+      "RBRBBRBR",
+      "BBRBRRBR"
+    ],
+    "expected": 29,
+    "prompt": "At each crossing in this woven mat, one strand passes over the other. How many crossings show the red strand passing over the blue strand? Answer with a number only.",
+    "reworded": "Count the intersections where the red thread is visibly on top of the blue thread. Give only the total number.",
+    "row_count": 7,
+    "column_count": 8,
+    "crossings": [
+      {
+        "row": 1,
+        "column": 1,
+        "x": 250,
+        "y": 210,
+        "over": "R"
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "x": 385,
+        "y": 210,
+        "over": "B"
+      },
+      {
+        "row": 1,
+        "column": 3,
+        "x": 520,
+        "y": 210,
+        "over": "R"
+      },
+      {
+        "row": 1,
+        "column": 4,
+        "x": 655,
+        "y": 210,
+        "over": "R"
+      },
+      {
+        "row": 1,
+        "column": 5,
+        "x": 790,
+        "y": 210,
+        "over": "B"
+      },
+      {
+        "row": 1,
+        "column": 6,
+        "x": 925,
+        "y": 210,
+        "over": "R"
+      },
+      {
+        "row": 1,
+        "column": 7,
+        "x": 1060,
+        "y": 210,
+        "over": "B"
+      },
+      {
+        "row": 1,
+        "column": 8,
+        "x": 1195,
+        "y": 210,
+        "over": "R"
+      },
+      {
+        "row": 2,
+        "column": 1,
+        "x": 250,
+        "y": 340,
+        "over": "B"
+      },
+      {
+        "row": 2,
+        "column": 2,
+        "x": 385,
+        "y": 340,
+        "over": "R"
+      },
+      {
+        "row": 2,
+        "column": 3,
+        "x": 520,
+        "y": 340,
+        "over": "R"
+      },
+      {
+        "row": 2,
+        "column": 4,
+        "x": 655,
+        "y": 340,
+        "over": "B"
+      },
+      {
+        "row": 2,
+        "column": 5,
+        "x": 790,
+        "y": 340,
+        "over": "B"
+      },
+      {
+        "row": 2,
+        "column": 6,
+        "x": 925,
+        "y": 340,
+        "over": "R"
+      },
+      {
+        "row": 2,
+        "column": 7,
+        "x": 1060,
+        "y": 340,
+        "over": "B"
+      },
+      {
+        "row": 2,
+        "column": 8,
+        "x": 1195,
+        "y": 340,
+        "over": "R"
+      },
+      {
+        "row": 3,
+        "column": 1,
+        "x": 250,
+        "y": 470,
+        "over": "R"
+      },
+      {
+        "row": 3,
+        "column": 2,
+        "x": 385,
+        "y": 470,
+        "over": "R"
+      },
+      {
+        "row": 3,
+        "column": 3,
+        "x": 520,
+        "y": 470,
+        "over": "B"
+      },
+      {
+        "row": 3,
+        "column": 4,
+        "x": 655,
+        "y": 470,
+        "over": "R"
+      },
+      {
+        "row": 3,
+        "column": 5,
+        "x": 790,
+        "y": 470,
+        "over": "B"
+      },
+      {
+        "row": 3,
+        "column": 6,
+        "x": 925,
+        "y": 470,
+        "over": "R"
+      },
+      {
+        "row": 3,
+        "column": 7,
+        "x": 1060,
+        "y": 470,
+        "over": "B"
+      },
+      {
+        "row": 3,
+        "column": 8,
+        "x": 1195,
+        "y": 470,
+        "over": "B"
+      },
+      {
+        "row": 4,
+        "column": 1,
+        "x": 250,
+        "y": 600,
+        "over": "B"
+      },
+      {
+        "row": 4,
+        "column": 2,
+        "x": 385,
+        "y": 600,
+        "over": "R"
+      },
+      {
+        "row": 4,
+        "column": 3,
+        "x": 520,
+        "y": 600,
+        "over": "B"
+      },
+      {
+        "row": 4,
+        "column": 4,
+        "x": 655,
+        "y": 600,
+        "over": "R"
+      },
+      {
+        "row": 4,
+        "column": 5,
+        "x": 790,
+        "y": 600,
+        "over": "R"
+      },
+      {
+        "row": 4,
+        "column": 6,
+        "x": 925,
+        "y": 600,
+        "over": "B"
+      },
+      {
+        "row": 4,
+        "column": 7,
+        "x": 1060,
+        "y": 600,
+        "over": "R"
+      },
+      {
+        "row": 4,
+        "column": 8,
+        "x": 1195,
+        "y": 600,
+        "over": "B"
+      },
+      {
+        "row": 5,
+        "column": 1,
+        "x": 250,
+        "y": 730,
+        "over": "R"
+      },
+      {
+        "row": 5,
+        "column": 2,
+        "x": 385,
+        "y": 730,
+        "over": "B"
+      },
+      {
+        "row": 5,
+        "column": 3,
+        "x": 520,
+        "y": 730,
+        "over": "B"
+      },
+      {
+        "row": 5,
+        "column": 4,
+        "x": 655,
+        "y": 730,
+        "over": "R"
+      },
+      {
+        "row": 5,
+        "column": 5,
+        "x": 790,
+        "y": 730,
+        "over": "B"
+      },
+      {
+        "row": 5,
+        "column": 6,
+        "x": 925,
+        "y": 730,
+        "over": "R"
+      },
+      {
+        "row": 5,
+        "column": 7,
+        "x": 1060,
+        "y": 730,
+        "over": "R"
+      },
+      {
+        "row": 5,
+        "column": 8,
+        "x": 1195,
+        "y": 730,
+        "over": "B"
+      },
+      {
+        "row": 6,
+        "column": 1,
+        "x": 250,
+        "y": 860,
+        "over": "R"
+      },
+      {
+        "row": 6,
+        "column": 2,
+        "x": 385,
+        "y": 860,
+        "over": "B"
+      },
+      {
+        "row": 6,
+        "column": 3,
+        "x": 520,
+        "y": 860,
+        "over": "R"
+      },
+      {
+        "row": 6,
+        "column": 4,
+        "x": 655,
+        "y": 860,
+        "over": "B"
+      },
+      {
+        "row": 6,
+        "column": 5,
+        "x": 790,
+        "y": 860,
+        "over": "B"
+      },
+      {
+        "row": 6,
+        "column": 6,
+        "x": 925,
+        "y": 860,
+        "over": "R"
+      },
+      {
+        "row": 6,
+        "column": 7,
+        "x": 1060,
+        "y": 860,
+        "over": "B"
+      },
+      {
+        "row": 6,
+        "column": 8,
+        "x": 1195,
+        "y": 860,
+        "over": "R"
+      },
+      {
+        "row": 7,
+        "column": 1,
+        "x": 250,
+        "y": 990,
+        "over": "B"
+      },
+      {
+        "row": 7,
+        "column": 2,
+        "x": 385,
+        "y": 990,
+        "over": "B"
+      },
+      {
+        "row": 7,
+        "column": 3,
+        "x": 520,
+        "y": 990,
+        "over": "R"
+      },
+      {
+        "row": 7,
+        "column": 4,
+        "x": 655,
+        "y": 990,
+        "over": "B"
+      },
+      {
+        "row": 7,
+        "column": 5,
+        "x": 790,
+        "y": 990,
+        "over": "R"
+      },
+      {
+        "row": 7,
+        "column": 6,
+        "x": 925,
+        "y": 990,
+        "over": "R"
+      },
+      {
+        "row": 7,
+        "column": 7,
+        "x": 1060,
+        "y": 990,
+        "over": "B"
+      },
+      {
+        "row": 7,
+        "column": 8,
+        "x": 1195,
+        "y": 990,
+        "over": "R"
+      }
+    ]
+  },
+  {
+    "id": "b",
+    "image": "weave-b.png",
+    "rows": [
+      "BRRBRRBB",
+      "RBBRBRBR",
+      "BRBRBBRR",
+      "RRBBRBRB",
+      "BBRBRRBR",
+      "BBRBRBBR",
+      "RBRRBBRB"
+    ],
+    "expected": 27,
+    "prompt": "At each crossing in this woven mat, one strand passes over the other. How many crossings show the red strand passing over the blue strand? Answer with a number only.",
+    "reworded": "Count the intersections where the red thread is visibly on top of the blue thread. Give only the total number.",
+    "row_count": 7,
+    "column_count": 8,
+    "crossings": [
+      {
+        "row": 1,
+        "column": 1,
+        "x": 250,
+        "y": 210,
+        "over": "B"
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "x": 385,
+        "y": 210,
+        "over": "R"
+      },
+      {
+        "row": 1,
+        "column": 3,
+        "x": 520,
+        "y": 210,
+        "over": "R"
+      },
+      {
+        "row": 1,
+        "column": 4,
+        "x": 655,
+        "y": 210,
+        "over": "B"
+      },
+      {
+        "row": 1,
+        "column": 5,
+        "x": 790,
+        "y": 210,
+        "over": "R"
+      },
+      {
+        "row": 1,
+        "column": 6,
+        "x": 925,
+        "y": 210,
+        "over": "R"
+      },
+      {
+        "row": 1,
+        "column": 7,
+        "x": 1060,
+        "y": 210,
+        "over": "B"
+      },
+      {
+        "row": 1,
+        "column": 8,
+        "x": 1195,
+        "y": 210,
+        "over": "B"
+      },
+      {
+        "row": 2,
+        "column": 1,
+        "x": 250,
+        "y": 340,
+        "over": "R"
+      },
+      {
+        "row": 2,
+        "column": 2,
+        "x": 385,
+        "y": 340,
+        "over": "B"
+      },
+      {
+        "row": 2,
+        "column": 3,
+        "x": 520,
+        "y": 340,
+        "over": "B"
+      },
+      {
+        "row": 2,
+        "column": 4,
+        "x": 655,
+        "y": 340,
+        "over": "R"
+      },
+      {
+        "row": 2,
+        "column": 5,
+        "x": 790,
+        "y": 340,
+        "over": "B"
+      },
+      {
+        "row": 2,
+        "column": 6,
+        "x": 925,
+        "y": 340,
+        "over": "R"
+      },
+      {
+        "row": 2,
+        "column": 7,
+        "x": 1060,
+        "y": 340,
+        "over": "B"
+      },
+      {
+        "row": 2,
+        "column": 8,
+        "x": 1195,
+        "y": 340,
+        "over": "R"
+      },
+      {
+        "row": 3,
+        "column": 1,
+        "x": 250,
+        "y": 470,
+        "over": "B"
+      },
+      {
+        "row": 3,
+        "column": 2,
+        "x": 385,
+        "y": 470,
+        "over": "R"
+      },
+      {
+        "row": 3,
+        "column": 3,
+        "x": 520,
+        "y": 470,
+        "over": "B"
+      },
+      {
+        "row": 3,
+        "column": 4,
+        "x": 655,
+        "y": 470,
+        "over": "R"
+      },
+      {
+        "row": 3,
+        "column": 5,
+        "x": 790,
+        "y": 470,
+        "over": "B"
+      },
+      {
+        "row": 3,
+        "column": 6,
+        "x": 925,
+        "y": 470,
+        "over": "B"
+      },
+      {
+        "row": 3,
+        "column": 7,
+        "x": 1060,
+        "y": 470,
+        "over": "R"
+      },
+      {
+        "row": 3,
+        "column": 8,
+        "x": 1195,
+        "y": 470,
+        "over": "R"
+      },
+      {
+        "row": 4,
+        "column": 1,
+        "x": 250,
+        "y": 600,
+        "over": "R"
+      },
+      {
+        "row": 4,
+        "column": 2,
+        "x": 385,
+        "y": 600,
+        "over": "R"
+      },
+      {
+        "row": 4,
+        "column": 3,
+        "x": 520,
+        "y": 600,
+        "over": "B"
+      },
+      {
+        "row": 4,
+        "column": 4,
+        "x": 655,
+        "y": 600,
+        "over": "B"
+      },
+      {
+        "row": 4,
+        "column": 5,
+        "x": 790,
+        "y": 600,
+        "over": "R"
+      },
+      {
+        "row": 4,
+        "column": 6,
+        "x": 925,
+        "y": 600,
+        "over": "B"
+      },
+      {
+        "row": 4,
+        "column": 7,
+        "x": 1060,
+        "y": 600,
+        "over": "R"
+      },
+      {
+        "row": 4,
+        "column": 8,
+        "x": 1195,
+        "y": 600,
+        "over": "B"
+      },
+      {
+        "row": 5,
+        "column": 1,
+        "x": 250,
+        "y": 730,
+        "over": "B"
+      },
+      {
+        "row": 5,
+        "column": 2,
+        "x": 385,
+        "y": 730,
+        "over": "B"
+      },
+      {
+        "row": 5,
+        "column": 3,
+        "x": 520,
+        "y": 730,
+        "over": "R"
+      },
+      {
+        "row": 5,
+        "column": 4,
+        "x": 655,
+        "y": 730,
+        "over": "B"
+      },
+      {
+        "row": 5,
+        "column": 5,
+        "x": 790,
+        "y": 730,
+        "over": "R"
+      },
+      {
+        "row": 5,
+        "column": 6,
+        "x": 925,
+        "y": 730,
+        "over": "R"
+      },
+      {
+        "row": 5,
+        "column": 7,
+        "x": 1060,
+        "y": 730,
+        "over": "B"
+      },
+      {
+        "row": 5,
+        "column": 8,
+        "x": 1195,
+        "y": 730,
+        "over": "R"
+      },
+      {
+        "row": 6,
+        "column": 1,
+        "x": 250,
+        "y": 860,
+        "over": "B"
+      },
+      {
+        "row": 6,
+        "column": 2,
+        "x": 385,
+        "y": 860,
+        "over": "B"
+      },
+      {
+        "row": 6,
+        "column": 3,
+        "x": 520,
+        "y": 860,
+        "over": "R"
+      },
+      {
+        "row": 6,
+        "column": 4,
+        "x": 655,
+        "y": 860,
+        "over": "B"
+      },
+      {
+        "row": 6,
+        "column": 5,
+        "x": 790,
+        "y": 860,
+        "over": "R"
+      },
+      {
+        "row": 6,
+        "column": 6,
+        "x": 925,
+        "y": 860,
+        "over": "B"
+      },
+      {
+        "row": 6,
+        "column": 7,
+        "x": 1060,
+        "y": 860,
+        "over": "B"
+      },
+      {
+        "row": 6,
+        "column": 8,
+        "x": 1195,
+        "y": 860,
+        "over": "R"
+      },
+      {
+        "row": 7,
+        "column": 1,
+        "x": 250,
+        "y": 990,
+        "over": "R"
+      },
+      {
+        "row": 7,
+        "column": 2,
+        "x": 385,
+        "y": 990,
+        "over": "B"
+      },
+      {
+        "row": 7,
+        "column": 3,
+        "x": 520,
+        "y": 990,
+        "over": "R"
+      },
+      {
+        "row": 7,
+        "column": 4,
+        "x": 655,
+        "y": 990,
+        "over": "R"
+      },
+      {
+        "row": 7,
+        "column": 5,
+        "x": 790,
+        "y": 990,
+        "over": "B"
+      },
+      {
+        "row": 7,
+        "column": 6,
+        "x": 925,
+        "y": 990,
+        "over": "B"
+      },
+      {
+        "row": 7,
+        "column": 7,
+        "x": 1060,
+        "y": 990,
+        "over": "R"
+      },
+      {
+        "row": 7,
+        "column": 8,
+        "x": 1195,
+        "y": 990,
+        "over": "B"
+      }
+    ]
+  },
+  {
+    "id": "c",
+    "image": "weave-c.png",
+    "rows": [
+      "RBBRBRBR",
+      "BRBRRBBR",
+      "RBRBBRBR",
+      "BBRRBRRB",
+      "BRRBRBRB",
+      "RBBRBRRB",
+      "RRRRBRRB"
+    ],
+    "expected": 30,
+    "prompt": "At each crossing in this woven mat, one strand passes over the other. How many crossings show the red strand passing over the blue strand? Answer with a number only.",
+    "reworded": "Count the intersections where the red thread is visibly on top of the blue thread. Give only the total number.",
+    "row_count": 7,
+    "column_count": 8,
+    "crossings": [
+      {
+        "row": 1,
+        "column": 1,
+        "x": 250,
+        "y": 210,
+        "over": "R"
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "x": 385,
+        "y": 210,
+        "over": "B"
+      },
+      {
+        "row": 1,
+        "column": 3,
+        "x": 520,
+        "y": 210,
+        "over": "B"
+      },
+      {
+        "row": 1,
+        "column": 4,
+        "x": 655,
+        "y": 210,
+        "over": "R"
+      },
+      {
+        "row": 1,
+        "column": 5,
+        "x": 790,
+        "y": 210,
+        "over": "B"
+      },
+      {
+        "row": 1,
+        "column": 6,
+        "x": 925,
+        "y": 210,
+        "over": "R"
+      },
+      {
+        "row": 1,
+        "column": 7,
+        "x": 1060,
+        "y": 210,
+        "over": "B"
+      },
+      {
+        "row": 1,
+        "column": 8,
+        "x": 1195,
+        "y": 210,
+        "over": "R"
+      },
+      {
+        "row": 2,
+        "column": 1,
+        "x": 250,
+        "y": 340,
+        "over": "B"
+      },
+      {
+        "row": 2,
+        "column": 2,
+        "x": 385,
+        "y": 340,
+        "over": "R"
+      },
+      {
+        "row": 2,
+        "column": 3,
+        "x": 520,
+        "y": 340,
+        "over": "B"
+      },
+      {
+        "row": 2,
+        "column": 4,
+        "x": 655,
+        "y": 340,
+        "over": "R"
+      },
+      {
+        "row": 2,
+        "column": 5,
+        "x": 790,
+        "y": 340,
+        "over": "R"
+      },
+      {
+        "row": 2,
+        "column": 6,
+        "x": 925,
+        "y": 340,
+        "over": "B"
+      },
+      {
+        "row": 2,
+        "column": 7,
+        "x": 1060,
+        "y": 340,
+        "over": "B"
+      },
+      {
+        "row": 2,
+        "column": 8,
+        "x": 1195,
+        "y": 340,
+        "over": "R"
+      },
+      {
+        "row": 3,
+        "column": 1,
+        "x": 250,
+        "y": 470,
+        "over": "R"
+      },
+      {
+        "row": 3,
+        "column": 2,
+        "x": 385,
+        "y": 470,
+        "over": "B"
+      },
+      {
+        "row": 3,
+        "column": 3,
+        "x": 520,
+        "y": 470,
+        "over": "R"
+      },
+      {
+        "row": 3,
+        "column": 4,
+        "x": 655,
+        "y": 470,
+        "over": "B"
+      },
+      {
+        "row": 3,
+        "column": 5,
+        "x": 790,
+        "y": 470,
+        "over": "B"
+      },
+      {
+        "row": 3,
+        "column": 6,
+        "x": 925,
+        "y": 470,
+        "over": "R"
+      },
+      {
+        "row": 3,
+        "column": 7,
+        "x": 1060,
+        "y": 470,
+        "over": "B"
+      },
+      {
+        "row": 3,
+        "column": 8,
+        "x": 1195,
+        "y": 470,
+        "over": "R"
+      },
+      {
+        "row": 4,
+        "column": 1,
+        "x": 250,
+        "y": 600,
+        "over": "B"
+      },
+      {
+        "row": 4,
+        "column": 2,
+        "x": 385,
+        "y": 600,
+        "over": "B"
+      },
+      {
+        "row": 4,
+        "column": 3,
+        "x": 520,
+        "y": 600,
+        "over": "R"
+      },
+      {
+        "row": 4,
+        "column": 4,
+        "x": 655,
+        "y": 600,
+        "over": "R"
+      },
+      {
+        "row": 4,
+        "column": 5,
+        "x": 790,
+        "y": 600,
+        "over": "B"
+      },
+      {
+        "row": 4,
+        "column": 6,
+        "x": 925,
+        "y": 600,
+        "over": "R"
+      },
+      {
+        "row": 4,
+        "column": 7,
+        "x": 1060,
+        "y": 600,
+        "over": "R"
+      },
+      {
+        "row": 4,
+        "column": 8,
+        "x": 1195,
+        "y": 600,
+        "over": "B"
+      },
+      {
+        "row": 5,
+        "column": 1,
+        "x": 250,
+        "y": 730,
+        "over": "B"
+      },
+      {
+        "row": 5,
+        "column": 2,
+        "x": 385,
+        "y": 730,
+        "over": "R"
+      },
+      {
+        "row": 5,
+        "column": 3,
+        "x": 520,
+        "y": 730,
+        "over": "R"
+      },
+      {
+        "row": 5,
+        "column": 4,
+        "x": 655,
+        "y": 730,
+        "over": "B"
+      },
+      {
+        "row": 5,
+        "column": 5,
+        "x": 790,
+        "y": 730,
+        "over": "R"
+      },
+      {
+        "row": 5,
+        "column": 6,
+        "x": 925,
+        "y": 730,
+        "over": "B"
+      },
+      {
+        "row": 5,
+        "column": 7,
+        "x": 1060,
+        "y": 730,
+        "over": "R"
+      },
+      {
+        "row": 5,
+        "column": 8,
+        "x": 1195,
+        "y": 730,
+        "over": "B"
+      },
+      {
+        "row": 6,
+        "column": 1,
+        "x": 250,
+        "y": 860,
+        "over": "R"
+      },
+      {
+        "row": 6,
+        "column": 2,
+        "x": 385,
+        "y": 860,
+        "over": "B"
+      },
+      {
+        "row": 6,
+        "column": 3,
+        "x": 520,
+        "y": 860,
+        "over": "B"
+      },
+      {
+        "row": 6,
+        "column": 4,
+        "x": 655,
+        "y": 860,
+        "over": "R"
+      },
+      {
+        "row": 6,
+        "column": 5,
+        "x": 790,
+        "y": 860,
+        "over": "B"
+      },
+      {
+        "row": 6,
+        "column": 6,
+        "x": 925,
+        "y": 860,
+        "over": "R"
+      },
+      {
+        "row": 6,
+        "column": 7,
+        "x": 1060,
+        "y": 860,
+        "over": "R"
+      },
+      {
+        "row": 6,
+        "column": 8,
+        "x": 1195,
+        "y": 860,
+        "over": "B"
+      },
+      {
+        "row": 7,
+        "column": 1,
+        "x": 250,
+        "y": 990,
+        "over": "R"
+      },
+      {
+        "row": 7,
+        "column": 2,
+        "x": 385,
+        "y": 990,
+        "over": "R"
+      },
+      {
+        "row": 7,
+        "column": 3,
+        "x": 520,
+        "y": 990,
+        "over": "R"
+      },
+      {
+        "row": 7,
+        "column": 4,
+        "x": 655,
+        "y": 990,
+        "over": "R"
+      },
+      {
+        "row": 7,
+        "column": 5,
+        "x": 790,
+        "y": 990,
+        "over": "B"
+      },
+      {
+        "row": 7,
+        "column": 6,
+        "x": 925,
+        "y": 990,
+        "over": "R"
+      },
+      {
+        "row": 7,
+        "column": 7,
+        "x": 1060,
+        "y": 990,
+        "over": "R"
+      },
+      {
+        "row": 7,
+        "column": 8,
+        "x": 1195,
+        "y": 990,
+        "over": "B"
+      }
+    ]
+  },
+  {
+    "id": "d",
+    "image": "weave-d.png",
+    "rows": [
+      "BRBRBBBB",
+      "RBRBBRBR",
+      "BBRBRRBR",
+      "BRRBRBBR",
+      "RBRRBBRB",
+      "BBRRBRBR",
+      "RBRBRRBB"
+    ],
+    "expected": 26,
+    "prompt": "At each crossing in this woven mat, one strand passes over the other. How many crossings show the red strand passing over the blue strand? Answer with a number only.",
+    "reworded": "Count the intersections where the red thread is visibly on top of the blue thread. Give only the total number.",
+    "row_count": 7,
+    "column_count": 8,
+    "crossings": [
+      {
+        "row": 1,
+        "column": 1,
+        "x": 250,
+        "y": 210,
+        "over": "B"
+      },
+      {
+        "row": 1,
+        "column": 2,
+        "x": 385,
+        "y": 210,
+        "over": "R"
+      },
+      {
+        "row": 1,
+        "column": 3,
+        "x": 520,
+        "y": 210,
+        "over": "B"
+      },
+      {
+        "row": 1,
+        "column": 4,
+        "x": 655,
+        "y": 210,
+        "over": "R"
+      },
+      {
+        "row": 1,
+        "column": 5,
+        "x": 790,
+        "y": 210,
+        "over": "B"
+      },
+      {
+        "row": 1,
+        "column": 6,
+        "x": 925,
+        "y": 210,
+        "over": "B"
+      },
+      {
+        "row": 1,
+        "column": 7,
+        "x": 1060,
+        "y": 210,
+        "over": "B"
+      },
+      {
+        "row": 1,
+        "column": 8,
+        "x": 1195,
+        "y": 210,
+        "over": "B"
+      },
+      {
+        "row": 2,
+        "column": 1,
+        "x": 250,
+        "y": 340,
+        "over": "R"
+      },
+      {
+        "row": 2,
+        "column": 2,
+        "x": 385,
+        "y": 340,
+        "over": "B"
+      },
+      {
+        "row": 2,
+        "column": 3,
+        "x": 520,
+        "y": 340,
+        "over": "R"
+      },
+      {
+        "row": 2,
+        "column": 4,
+        "x": 655,
+        "y": 340,
+        "over": "B"
+      },
+      {
+        "row": 2,
+        "column": 5,
+        "x": 790,
+        "y": 340,
+        "over": "B"
+      },
+      {
+        "row": 2,
+        "column": 6,
+        "x": 925,
+        "y": 340,
+        "over": "R"
+      },
+      {
+        "row": 2,
+        "column": 7,
+        "x": 1060,
+        "y": 340,
+        "over": "B"
+      },
+      {
+        "row": 2,
+        "column": 8,
+        "x": 1195,
+        "y": 340,
+        "over": "R"
+      },
+      {
+        "row": 3,
+        "column": 1,
+        "x": 250,
+        "y": 470,
+        "over": "B"
+      },
+      {
+        "row": 3,
+        "column": 2,
+        "x": 385,
+        "y": 470,
+        "over": "B"
+      },
+      {
+        "row": 3,
+        "column": 3,
+        "x": 520,
+        "y": 470,
+        "over": "R"
+      },
+      {
+        "row": 3,
+        "column": 4,
+        "x": 655,
+        "y": 470,
+        "over": "B"
+      },
+      {
+        "row": 3,
+        "column": 5,
+        "x": 790,
+        "y": 470,
+        "over": "R"
+      },
+      {
+        "row": 3,
+        "column": 6,
+        "x": 925,
+        "y": 470,
+        "over": "R"
+      },
+      {
+        "row": 3,
+        "column": 7,
+        "x": 1060,
+        "y": 470,
+        "over": "B"
+      },
+      {
+        "row": 3,
+        "column": 8,
+        "x": 1195,
+        "y": 470,
+        "over": "R"
+      },
+      {
+        "row": 4,
+        "column": 1,
+        "x": 250,
+        "y": 600,
+        "over": "B"
+      },
+      {
+        "row": 4,
+        "column": 2,
+        "x": 385,
+        "y": 600,
+        "over": "R"
+      },
+      {
+        "row": 4,
+        "column": 3,
+        "x": 520,
+        "y": 600,
+        "over": "R"
+      },
+      {
+        "row": 4,
+        "column": 4,
+        "x": 655,
+        "y": 600,
+        "over": "B"
+      },
+      {
+        "row": 4,
+        "column": 5,
+        "x": 790,
+        "y": 600,
+        "over": "R"
+      },
+      {
+        "row": 4,
+        "column": 6,
+        "x": 925,
+        "y": 600,
+        "over": "B"
+      },
+      {
+        "row": 4,
+        "column": 7,
+        "x": 1060,
+        "y": 600,
+        "over": "B"
+      },
+      {
+        "row": 4,
+        "column": 8,
+        "x": 1195,
+        "y": 600,
+        "over": "R"
+      },
+      {
+        "row": 5,
+        "column": 1,
+        "x": 250,
+        "y": 730,
+        "over": "R"
+      },
+      {
+        "row": 5,
+        "column": 2,
+        "x": 385,
+        "y": 730,
+        "over": "B"
+      },
+      {
+        "row": 5,
+        "column": 3,
+        "x": 520,
+        "y": 730,
+        "over": "R"
+      },
+      {
+        "row": 5,
+        "column": 4,
+        "x": 655,
+        "y": 730,
+        "over": "R"
+      },
+      {
+        "row": 5,
+        "column": 5,
+        "x": 790,
+        "y": 730,
+        "over": "B"
+      },
+      {
+        "row": 5,
+        "column": 6,
+        "x": 925,
+        "y": 730,
+        "over": "B"
+      },
+      {
+        "row": 5,
+        "column": 7,
+        "x": 1060,
+        "y": 730,
+        "over": "R"
+      },
+      {
+        "row": 5,
+        "column": 8,
+        "x": 1195,
+        "y": 730,
+        "over": "B"
+      },
+      {
+        "row": 6,
+        "column": 1,
+        "x": 250,
+        "y": 860,
+        "over": "B"
+      },
+      {
+        "row": 6,
+        "column": 2,
+        "x": 385,
+        "y": 860,
+        "over": "B"
+      },
+      {
+        "row": 6,
+        "column": 3,
+        "x": 520,
+        "y": 860,
+        "over": "R"
+      },
+      {
+        "row": 6,
+        "column": 4,
+        "x": 655,
+        "y": 860,
+        "over": "R"
+      },
+      {
+        "row": 6,
+        "column": 5,
+        "x": 790,
+        "y": 860,
+        "over": "B"
+      },
+      {
+        "row": 6,
+        "column": 6,
+        "x": 925,
+        "y": 860,
+        "over": "R"
+      },
+      {
+        "row": 6,
+        "column": 7,
+        "x": 1060,
+        "y": 860,
+        "over": "B"
+      },
+      {
+        "row": 6,
+        "column": 8,
+        "x": 1195,
+        "y": 860,
+        "over": "R"
+      },
+      {
+        "row": 7,
+        "column": 1,
+        "x": 250,
+        "y": 990,
+        "over": "R"
+      },
+      {
+        "row": 7,
+        "column": 2,
+        "x": 385,
+        "y": 990,
+        "over": "B"
+      },
+      {
+        "row": 7,
+        "column": 3,
+        "x": 520,
+        "y": 990,
+        "over": "R"
+      },
+      {
+        "row": 7,
+        "column": 4,
+        "x": 655,
+        "y": 990,
+        "over": "B"
+      },
+      {
+        "row": 7,
+        "column": 5,
+        "x": 790,
+        "y": 990,
+        "over": "R"
+      },
+      {
+        "row": 7,
+        "column": 6,
+        "x": 925,
+        "y": 990,
+        "over": "R"
+      },
+      {
+        "row": 7,
+        "column": 7,
+        "x": 1060,
+        "y": 990,
+        "over": "B"
+      },
+      {
+        "row": 7,
+        "column": 8,
+        "x": 1195,
+        "y": 990,
+        "over": "B"
+      }
+    ]
+  }
+]

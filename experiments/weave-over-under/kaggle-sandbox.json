@@ -1,0 +1,16 @@
+{
+  "observed_date_utc": "2026-12-10",
+  "submission_slug": "count-the-visible.zip",
+  "prompt": "At each crossing in this woven mat, one strand passes over the other. How many crossings show the red strand passing over the blue strand? Answer with a number only.",
+  "image": "weave-c.png",
+  "expected": 30,
+  "criteria": "The correct answer is 30. Accept the integer 30, including when the response adds brief explanatory text.",
+  "task_type": "Vision",
+  "sandbox_responses": [
+    {"model": "Gemini 4 Hydrogen", "response": "37", "correct": false},
+    {"model": "Claude Sonnet 5.5", "response": "30", "correct": true},
+    {"model": "GPT-6.2 Sol", "response": "30", "correct": true}
+  ],
+  "scoring_status_at_recording": "Running",
+  "notes": "One official Kaggle sandbox response was incorrect. Submit-to-score was initiated separately; this record does not claim its result is complete."
+}

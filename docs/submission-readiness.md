@@ -1,7 +1,7 @@
 # HFE Submission Readiness
 
-**Last checked:** 2026-12-09  
-**Status:** The clock-alignment candidate was submitted for scoring and completed four evaluation attempts. It produced no model failures, and no task is selected for final evaluation.
+**Last checked:** 2026-12-10
+**Status:** The clock-alignment task completed with no failures. A new woven-mat candidate produced one wrong answer in the Kaggle sandbox and has been submitted for scoring; that scoring run is still pending. No task is selected for final evaluation.
 
 ## What Kaggle requires
 
@@ -13,7 +13,7 @@ The submission form collects:
 - One task type tag: Math, Reasoning, Spatial & Positional, Vision, or Others.
 - A task description of at most 500 characters.
 
-The Kaggle task page also asks contributors to check that a friend solves the task in under two minutes without tools and agrees with the answer; that there is one unambiguous answer; that frontier models fail on repeated trials and across surface changes; that the image is legible and free of confusing artifacts; and that the idea is original. The on-page workflow is **Test in the sandbox → Submit to score → Pick your best 2**. The sandbox runs three frontier models. The page showed a deadline of **December 15, 2026, 8:59 PM GMT-3**, five scoring submissions remaining for the day, and up to two tasks to select for final evaluation.
+The Kaggle task page also asks contributors to check that a friend solves the task in under two minutes without tools and agrees with the answer; that there is one unambiguous answer; that frontier models fail on repeated trials and across surface changes; that the image is legible and free of confusing artifacts; and that the idea is original. The on-page workflow is **Test in the sandbox → Submit to score → Pick your best 2**. The sandbox runs three frontier models. The page showed a deadline of **December 15, 2026, 8:59 PM GMT-3**, three scoring submissions remaining after the new task was submitted, and up to two tasks to select for final evaluation.
 
 ## Sandbox triage completed
 
@@ -32,6 +32,10 @@ The clock candidate is not recommended for submission because all three sandbox 
 ## New gift-tag candidate
 
 The new [`gift-tag pilot`](../experiments/gift-self-addressing/README.md) asks whether a numbered gift is from a person to themself. Gemini 3.5 Flash-Lite guessed a number on selected layouts when the prompt asserted that exactly one existed, but returned `None` under clear paraphrases; the denser sixteen-tag variant was also answered correctly in all eight completed trials. These observations are small-model screening only, show wording sensitivity, and do not qualify the task for scoring. Human validation is absent, and the public HFE already contains a related negative-fact-verification task family. Do not submit this candidate.
+
+## Woven-mat over-under candidate
+
+The [`woven-mat pilot`](../experiments/weave-over-under/README.md) asks how many crossings show the red strand passing over the blue strand. In 14 completed Gemini 3.5 Flash-Lite calls across four layouts and two wordings, every answer was incorrect; on layout C (reference `30`), all six repeated calls were wrong (`28` five times and `24` once). In the Kaggle sandbox, Gemini 4 Hydrogen answered `37`, while Claude Sonnet 5.5 and GPT-6.2 Sol answered `30`. The task was then submitted to scoring as `count-the-visible.zip`; the run was still `Running` when last checked. This is the first observed frontier-model error for this candidate, but official scored results and four-person human validation remain pending. The public HFE prompt text did not reveal a weaving task, while published work on line-intersection counting and visual string tracing presents a mechanism-level originality risk.
 
 ## Kaggle scoring result
 
